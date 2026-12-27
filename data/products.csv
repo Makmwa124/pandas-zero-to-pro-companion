@@ -1,0 +1,21 @@
+product_id,product_name,category,origin,roast,bag_g,list_price
+P01,Saltbush House Blend,Blend,Brazil/Colombia,Medium,250,17.5
+P02,Saltbush House Blend 1kg,Blend,Brazil/Colombia,Medium,1000,56.0
+P03,Night Shift Espresso,Blend,Brazil/India,Dark,250,18.5
+P04,Night Shift Espresso 1kg,Blend,Brazil/India,Dark,1000,59.0
+P05,Morning Mallee Filter,Blend,Ethiopia/Kenya,Light,250,19.5
+P06,Decaf Swiss Water,Blend,Colombia,Medium,250,19.5
+P07,Ethiopia Yirgacheffe,Single Origin,Ethiopia,Light,250,24.0
+P08,Colombia Huila,Single Origin,Colombia,Medium,250,22.0
+P09,Guatemala Antigua,Single Origin,Guatemala,Medium,250,23.0
+P10,Kenya AA,Single Origin,Kenya,Light,250,26.0
+P11,Sumatra Mandheling,Single Origin,Indonesia,Dark,250,23.0
+P12,PNG Highlands,Single Origin,Papua New Guinea,Medium,250,22.0
+P13,Wholesale Espresso 5kg,Wholesale,Brazil/India,Dark,5000,255.0
+P14,Wholesale House 5kg,Wholesale,Brazil/Colombia,Medium,5000,245.0
+P15,Pour-Over Kit,Equipment,,,,49.0
+P16,Hand Grinder,Equipment,,,,95.0
+P17,Stovetop Moka Pot,Equipment,,,,45.0
+P18,Paper Filters x100,Equipment,,,,9.5
+P19,Keep Cup 12oz,Merchandise,,,,32.0
+P20,Saltbush Tote Bag,Merchandise,,,,15.0

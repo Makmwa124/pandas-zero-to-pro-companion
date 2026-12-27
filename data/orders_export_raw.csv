@@ -1,0 +1,401 @@
+Order No,Order Date,Customer,State,Channel,Product,Qty,Unit Price,Discount
+112079,2026-06-01,Harrison White,SA,Online,Saltbush House Blend,2,17.50,0.0
+112080,01/06/2026,Ivy Singh,SA,Online,Colombia Huila,1,22.00,0.0
+112080,2026-06-01,Ivy Singh,SA,Online,PNG Highlands,1,$22.00,0.0
+112080,2026-06-01,Ivy Singh,SA,Online,Saltbush House Blend,3,17.50,0.0
+112081,2026-06-01,Ruby Ryan,SA,Online,Saltbush Tote Bag,2,15.00,0.0
+112081,01/06/2026,Ruby Ryan,SA,Online,Sumatra Mandheling,2,23.00,0.0
+112082,2026-06-01,Daniel Wright,SA,Online,PNG Highlands,1,22.00,10%
+112083,01/06/2026,Wei Chen,VIC,Online,Morning Mallee Filter,3,$19.50,0%
+112084,2026-06-01,Daniel Young,NSW,Online,Saltbush Tote Bag,2,$15.00,0.1
+112084,2026-06-01,Daniel Young,NSW,Online,Morning Mallee Filter,1,19.50,0.1
+112085,2026-06-01,Salt & Ash,SA,Wholesale ,Paper Filters x100,2,$9.50,0.1
+112086,2026-06-01,Corner Pocket Espresso,SA,Wholesale,Wholesale House 5kg,3,245.00,0.1
+112087,2026-06-01,Coast Road Kiosk,SA,Wholesale ,Wholesale Espresso 5kg,8,$255.00,0.1
+112099,2026-06-02,Sam Walker,South Australia,Online,Night Shift Espresso 1kg,1,59.00,0.0
+112100,2026-06-02,Daniel Wilson,SA,Online,Night Shift Espresso,1,$18.50,0.1
+112101,2026-06-02,Grace Papadopoulos,SA,Online,Sumatra Mandheling,3,$23.00,10%
+112102,02/06/2026,THOMAS CHEN,South Australia,Online ,Stovetop Moka Pot,1,45.00,0.1
+112102,2026-06-02,Thomas Chen,SA,Online,Colombia Huila,1,$22.00,0.1
+112103,2026-06-02,Tom Nguyen,NSW,Online,Guatemala Antigua,1,$23.00,10%
+112104,2026-06-02,Harbour Lights Café,SA,Wholesale,Wholesale Espresso 5kg,2,255.00,0.1
+112105,02/06/2026,Two Magpies,SA,Wholesale,Wholesale House 5kg,5,245.00,0.1
+112105,2026-06-02,  Two Magpies,SA,Wholesale,Wholesale Espresso 5kg,4,255.00,0.1
+112114,03 Jun 2026,Archie Allen,South Australia,Online,Saltbush House Blend,1,$17.50,0.0
+112115,2026-06-03,Nina Thompson,SA,Online,Sumatra Mandheling,1,$23.00,0.1
+112115,03/06/2026,nina thompson ,SA,Online,Kenya AA,1,$26.00,0.1
+112115,03 Jun 2026,Nina Thompson,SA,Online ,Colombia Huila,1,22.00,0.1
+112116,2026-06-03,Lily Harris,SA,Online,Sumatra Mandheling,1,23.00,0.1
+112116,03/06/2026,Lily Harris,SA,Online,PNG Highlands,1,22.00,0.1
+112117,2026-06-03,William Nguyen,SA,Online,Saltbush House Blend,1,17.50,0%
+112117,2026-06-03,William Nguyen,SA,Online ,Keep Cup 12oz,3,$32.00,0.0
+112117,03/06/2026,William Nguyen,SA,Online ,Morning Mallee Filter,2,$19.50,0.0
+112118,2026-06-03,Grace Papadopoulos,SA,ONLINE,Decaf Swiss Water,1,19.50,0.0
+112119,2026-06-03,Leo Kaur,NSW,Online,Ethiopia Yirgacheffe,1,24.00,0%
+112120,2026-06-03,Thomas Taylor,NT,Online ,PNG Highlands,1,22.00,10%
+112120,03/06/2026,,NT,Online,Saltbush House Blend,2,$17.50,10%
+112121,03/06/2026,thomas clarke ,SA,Online,Guatemala Antigua,2,$23.00,0.0
+112122,2026-06-03,Amelia Murphy,South Australia,Online,Night Shift Espresso,-1,18.50,10%
+112123,2026-06-03,Sunday Supply,SA,Wholesale,Wholesale House 5kg,7,245.00,10%
+112124,03/06/2026,Banksia Brew,SA,Wholesale,Paper Filters x100,5,9.50,0.1
+112124,2026-06-03,Banksia Brew,SA,Wholesale,Wholesale Espresso 5kg,6,255.00,0.1
+112125,03/06/2026,Coast Road Kiosk,SA,Wholesale,Wholesale House 5kg,3,$245.00,0.1
+112134,2026-06-04,WEI THOMPSON,South Australia,Online ,Saltbush House Blend,1,17.50,0%
+112135,04 Jun 2026,Thomas Kelly,SA,Online,Saltbush House Blend,1,17.50,0.0
+112135,2026-06-04,Thomas Kelly,SA,Online,Saltbush House Blend 1kg,1,56.00,0%
+112136,2026-06-04,Isla Lee,TAS,Online,Kenya AA,1,$26.00,0.0
+112136,2026-06-04,Isla Lee,TAS,Online,Night Shift Espresso,3,18.50,0.0
+112136,04/06/2026,ISLA LEE,TAS,Online ,Night Shift Espresso 1kg,1,59.00,0.0
+112137,04 Jun 2026,Daniel Ryan,SA,Online,Stovetop Moka Pot,2,45.00,0.1
+112138,2026-06-04,Liam Davies,QLD,Online,Morning Mallee Filter,1,19.50,0.0
+112138,04/06/2026,Liam Davies,QLD,ONLINE,Saltbush House Blend,2,17.50,0.0
+112139,2026-06-04,Wei Patel,South Australia,Online,Saltbush House Blend,1,17.50,0.1
+112139,2026-06-04,Wei Patel,SA,Online,Night Shift Espresso,2,18.50,0.1
+112139,2026-06-04,Wei Patel,SA,Online,PNG Highlands,1,$22.00,0.1
+112140,04/06/2026,Daniel Rossi,South Australia,Online,Morning Mallee Filter,1,$19.50,0%
+112140,2026-06-04,daniel rossi ,SA,Online,Colombia Huila,1,22.00,0%
+112141,04/06/2026,Olivia Walker,SA,Online,Paper Filters x100,1,9.50,10%
+112141,2026-06-04,  Olivia Walker,SA,Online,Night Shift Espresso,2,18.50,0.1
+112141,04/06/2026,Olivia Walker,South Australia,Online,Decaf Swiss Water,1,19.50,10%
+112142,04 Jun 2026,Night Owl Bar,South Australia,Wholesale,Wholesale House 5kg,8,$245.00,10%
+112142,04/06/2026,Night Owl Bar,SA,Wholesale,Paper Filters x100,3,$9.50,0.1
+112143,2026-06-04,Quandong Café,SA,Wholesale,Wholesale House 5kg,5,245.00,10%
+112144,04/06/2026,Banksia Brew,SA,Wholesale,Paper Filters x100,5,9.50,0.1
+112145,04/06/2026,COAST ROAD KIOSK,SA,Wholesale,Wholesale House 5kg,8,245.00,0.1
+112153,2026-06-05,Liam Thompson,SA,Online,Morning Mallee Filter,2,19.50,0.1
+112153,2026-06-05,Liam Thompson,SA,ONLINE,Saltbush House Blend,1,17.50,0.1
+112154,05 Jun 2026,Lily Wilson,SA,Online,Saltbush House Blend,1,17.50,0%
+112155,2026-06-05,Isla Harris,VIC,Online,Sumatra Mandheling,1,23.00,0.0
+112156,2026-06-05,Priya Hall,SA,Online,Night Shift Espresso 1kg,1,59.00,0.1
+112156,05/06/2026,Priya Hall,SA,Online,Morning Mallee Filter,1,19.50,10%
+112157,05/06/2026,Wei Ryan,SA,Online,Saltbush House Blend,1,17.50,0.0
+112157,2026-06-05,Wei Ryan,SA,Online,Night Shift Espresso 1kg,1,59.00,0.0
+112158,2026-06-05,Harrison Scott,SA,Online,Saltbush House Blend 1kg,1,$56.00,0.0
+112158,05/06/2026,Harrison Scott,SA,Online,Guatemala Antigua,1,$23.00,0.0
+112159,05/06/2026,Priya Taylor,SA,Online,Kenya AA,2,$26.00,10%
+112160,05/06/2026,Jack King,South Australia,Online,Colombia Huila,1,22.00,10%
+112160,2026-06-05,Jack King,SA,Online,Ethiopia Yirgacheffe,2,24.00,10%
+112161,2026-06-05,Bluegum Kitchen,SA,Wholesale ,Wholesale House 5kg,8,245.00,0.1
+112161,2026-06-05,Bluegum Kitchen,SA,Wholesale,Paper Filters x100,4,9.50,10%
+112162,05/06/2026,TWO MAGPIES,SA,Wholesale,Wholesale Espresso 5kg,7,$255.00,10%
+112163,2026-06-05,Red Gum Bakery,SA,Wholesale,Wholesale Espresso 5kg,4,255.00,0.1
+112170,2026-06-06,Liam Thompson,SA,Online,Night Shift Espresso 1kg,1,59.00,10%
+112170,2026-06-06,Liam Thompson,SA,Online,Ethiopia Yirgacheffe,1,24.00,10%
+112171,06/06/2026,Aisha Papadopoulos,SA,Online,Ethiopia Yirgacheffe,2,24.00,0.0
+112172,2026-06-06,Archie King,SA,Online,Decaf Swiss Water,1,$19.50,10%
+112172,06/06/2026,ARCHIE KING,SA,Online,Morning Mallee Filter,2,$19.50,10%
+112173,06/06/2026,Wei Patel,SA,Online ,Saltbush House Blend,3,17.50,0.1
+112173,06/06/2026,Wei Patel,South Australia,Online ,Guatemala Antigua,1,23.00,0.1
+112173,06/06/2026,  Wei Patel,SA,Online,Ethiopia Yirgacheffe,1,$24.00,10%
+112174,2026-06-06,Oliver Ryan,SA,Online,Night Shift Espresso,1,18.50,0.0
+112175,2026-06-06,Nina White,SA,Online,Sumatra Mandheling,2,23.00,0.1
+112176,2026-06-06,Raj Nguyen,SA,Online ,Decaf Swiss Water,1,$19.50,10%
+112177,2026-06-06,TOM THOMPSON,SA,Online,Kenya AA,1,26.00,0.1
+112178,2026-06-06,Leo Lee,TAS,Online,Night Shift Espresso,1,$18.50,0.0
+112178,06 Jun 2026,Leo Lee,TAS,Online,Guatemala Antigua,1,$23.00,0%
+112178,06/06/2026,Leo Lee,TAS,Online ,Morning Mallee Filter,1,$19.50,0%
+112179,2026-06-06,Hannah Patel,SA,Online,Night Shift Espresso,1,18.50,0.1
+112179,06/06/2026,Hannah Patel,SA,Online,Saltbush House Blend,1,$17.50,10%
+112179,06/06/2026,Hannah Patel,SA,Online,Stovetop Moka Pot,1,45.00,0.1
+112187,07/06/2026,Noah White,NT,Online,Ethiopia Yirgacheffe,1,24.00,0.1
+112187,2026-06-07,Noah White,NT,Online,Keep Cup 12oz,2,32.00,0.1
+112187,07/06/2026,Noah White,NT,Online,Sumatra Mandheling,1,$23.00,0.1
+112188,07/06/2026,LUCAS HALL,SA,Online,Guatemala Antigua,1,$23.00,0.1
+112188,07 Jun 2026,  Lucas Hall,SA,Online,Colombia Huila,3,22.00,0.1
+112200,08 Jun 2026,Archie Allen,SA,Online,Night Shift Espresso,3,18.50,0%
+112200,08/06/2026,archie allen ,SA,Online,Ethiopia Yirgacheffe,2,24.00,0.0
+112200,2026-06-08,  Archie Allen,South Australia,Online,Morning Mallee Filter,3,19.50,0.0
+112201,2026-06-08,Jack White,SA,Online,Saltbush House Blend,2,17.50,0%
+112201,2026-06-08,Jack White,South Australia,Online,Night Shift Espresso,1,18.50,0%
+112202,2026-06-08,Oliver Singh,SA,Online,Night Shift Espresso,1,$18.50,10%
+112202,2026-06-08,Oliver Singh,SA,Online,Saltbush House Blend,3,17.50,0.1
+112203,08/06/2026,  James White,SA,Online,Morning Mallee Filter,1,$19.50,10%
+112204,08/06/2026,Aisha Martin,VIC,Online,Night Shift Espresso,1,18.50,0.0
+112205,2026-06-08,Charlotte Scott,SA,Online,Saltbush Tote Bag,1,15.00,0.0
+112205,2026-06-08,Charlotte Scott,SA,ONLINE,Saltbush House Blend 1kg,1,56.00,0%
+112205,08/06/2026,Charlotte Scott,SA,Online,Saltbush House Blend,2,17.50,0.0
+112206,08/06/2026,Bluegum Kitchen,SA,Wholesale,Wholesale Espresso 5kg,8,255.00,10%
+112209,2026-06-09,Tom Taylor,SA,Online,Night Shift Espresso,1,$18.50,0.1
+112210,2026-06-09,Henry Chen,South Australia,Online,Kenya AA,1,26.00,0.0
+112210,2026-06-09,HENRY CHEN,SA,Online ,Night Shift Espresso,2,18.50,0%
+112210,2026-06-09,henry chen ,SA,Online,Morning Mallee Filter,3,19.50,0.0
+112211,2026-06-09,Aisha Ryan,VIC,Online,Morning Mallee Filter,2,19.50,10%
+112211,09 Jun 2026,Aisha Ryan,VIC,Online,Night Shift Espresso,2,18.50,10%
+112212,09/06/2026,tom patel ,SA,Online,Night Shift Espresso 1kg,1,$59.00,10%
+112213,2026-06-09,Priya Hall,VIC,ONLINE,Sumatra Mandheling,2,23.00,0.1
+112213,09 Jun 2026,  Priya Hall,VIC,Online,Guatemala Antigua,2,$23.00,0.1
+112214,2026-06-09,Raj Rossi,ACT,Online,Ethiopia Yirgacheffe,N/A,24.00,0%
+112214,09/06/2026,Raj Rossi,ACT,Online,Colombia Huila,2,22.00,0.0
+112215,2026-06-09,LITTLE WREN CAFÉ,SA,Wholesale,Wholesale House 5kg,6,245.00,10%
+112226,2026-06-10,SAM KAUR,TAS,Online,Night Shift Espresso 1kg,1,59.00,0%
+112226,10/06/2026,Sam Kaur,TAS,Online,Saltbush House Blend,1,$17.50,0.0
+112227,2026-06-10,  Ben Allen,SA,Online,Colombia Huila,1,22.00,0%
+112227,10/06/2026,Ben Allen,SA,Online,Guatemala Antigua,2,23.00,0%
+112228,2026-06-10,James Nguyen,SA,Online,Guatemala Antigua,2,23.00,10%
+112229,2026-06-10,Ethan Kaur,SA,Online,Guatemala Antigua,1,$23.00,10%
+112230,10/06/2026,Mei Chen,nsw,Online,Saltbush House Blend 1kg,1,56.00,0%
+112230,10 Jun 2026,Mei Chen,NSW,Online,Colombia Huila,1,$22.00,0.0
+112231,10/06/2026,Charlotte Thompson,ACT,Online,Saltbush House Blend,1,$17.50,0.0
+112231,10/06/2026,Charlotte Thompson,ACT,Online,PNG Highlands,2,22.00,0.0
+112232,2026-06-10,Max Singh,SA,Online ,Decaf Swiss Water,2,19.50,0%
+112238,2026-06-11,Daniel Clarke,SA,Online,Saltbush House Blend,1,$17.50,0%
+112239,11/06/2026,Olivia Nguyen,SA,Online,Keep Cup 12oz,2,32.00,0.1
+112239,2026-06-11,Olivia Nguyen,SA,Online,Sumatra Mandheling,1,$23.00,0.1
+112240,2026-06-11,Charlotte Kaur,NT,Online,PNG Highlands,1,22.00,0.1
+112240,2026-06-11,Charlotte Kaur,NT,ONLINE,Paper Filters x100,1,$9.50,10%
+112240,2026-06-11,Charlotte Kaur,NT,Online,Saltbush House Blend,2,17.50,10%
+112241,11/06/2026,GRACE KAUR,SA,Online,Saltbush House Blend,1,$17.50,0.0
+112242,11/06/2026,oliver scott ,SA,Online,PNG Highlands,3,22.00,0.0
+112243,2026-06-11,Hannah King,SA,Online,Paper Filters x100,3,9.50,10%
+112243,2026-06-11,Hannah King,SA,Online,Night Shift Espresso,1,18.50,10%
+112243,2026-06-11,Hannah King,SA,Online ,Ethiopia Yirgacheffe,1,24.00,10%
+112244,2026-06-11,Chloe Scott,SA,Online,Pour-Over Kit,3,49.00,0.0
+112245,11/06/2026,old mill café ,South Australia,Wholesale,Wholesale House 5kg,5,245.00,10%
+112245,2026-06-11,Old Mill Café,SA,WHOLESALE,Paper Filters x100,5,9.50,0.1
+112246,2026-06-11,The Grind Room,SA,Wholesale,Paper Filters x100,-1,9.50,10%
+112247,11/06/2026,Fig & Sparrow,SA,Wholesale ,Paper Filters x100,2,$9.50,0.1
+112247,2026-06-11,Fig & Sparrow,SA,WHOLESALE,Wholesale Espresso 5kg,2,255.00,0.1
+112252,12 Jun 2026,Raj Brown,SA,Online,Colombia Huila,2,$22.00,10%
+112252,2026-06-12,  Raj Brown,SA,Online,Saltbush House Blend,2,$17.50,10%
+112253,2026-06-12,  William Papadopoulos,SA,Online,Kenya AA,1,26.00,0%
+112254,12/06/2026,Liam Thompson,SA,Online,Morning Mallee Filter,1,19.50,0.1
+112255,12/06/2026,Henry Hall,SA,Online ,Sumatra Mandheling,1,23.00,0%
+112256,12/06/2026,GRACE ANDERSON,SA,Online,Ethiopia Yirgacheffe,1,24.00,0.1
+112256,12/06/2026,Grace Anderson,SA,Online,Morning Mallee Filter,1,19.50,0.1
+112256,2026-06-12,Grace Anderson,SA,Online,Saltbush House Blend,1,17.50,0.1
+112257,12 Jun 2026,Ben Nguyen,WA,Online ,Morning Mallee Filter,1,$19.50,0%
+112258,2026-06-12,Salt & Ash,South Australia,Wholesale,Wholesale Espresso 5kg,6,255.00,0.1
+112259,12 Jun 2026,Bluegum Kitchen,SA,Wholesale,Paper Filters x100,2,9.50,10%
+112260,12 Jun 2026,CORNER POCKET ESPRESSO,SA,Wholesale ,Wholesale House 5kg,6,245.00,10%
+112260,12 Jun 2026,Corner Pocket Espresso,SA,Wholesale,Paper Filters x100,2,9.50,0.1
+112261,2026-06-12,night owl bar ,SA,Wholesale,Wholesale House 5kg,3,245.00,10%
+112262,12/06/2026,,SA,Wholesale,Wholesale House 5kg,7,245.00,0.1
+112263,2026-06-12,Lantern Café,SA,Wholesale,Wholesale House 5kg,4,$245.00,0.1
+112263,12 Jun 2026,Lantern Café,SA,Wholesale,Wholesale Espresso 5kg,4,$255.00,0.1
+112277,2026-06-13,raj murphy ,NT,Online,Saltbush Tote Bag,1,15.00,10%
+112277,13/06/2026,Raj Murphy,NT,Online,Colombia Huila,1,22.00,10%
+112278,13/06/2026,James Nguyen,South Australia,ONLINE,Morning Mallee Filter,1,19.50,10%
+112278,2026-06-13,James Nguyen,South Australia,ONLINE,Colombia Huila,2,22.00,0.1
+112279,13/06/2026,Zoe Nguyen,SA,Online,Decaf Swiss Water,1,19.50,0.1
+112279,13/06/2026,zoe nguyen ,South Australia,Online,Night Shift Espresso,1,$18.50,10%
+112280,13 Jun 2026,Amelia White,SA,Online,PNG Highlands,1,$22.00,0.0
+112281,2026-06-13,Lily Harris,SA,ONLINE,Sumatra Mandheling,3,23.00,10%
+112282,2026-06-13,Ethan Clarke,SA,Online ,Saltbush House Blend,2,17.50,10%
+112282,2026-06-13,Ethan Clarke,SA,Online,Morning Mallee Filter,3,$19.50,10%
+112282,2026-06-13,Ethan Clarke,SA,Online,Morning Mallee Filter,3,$19.50,10%
+112283,2026-06-13,  Tom Scott,NSW,Online,Morning Mallee Filter,2,19.50,0.0
+112284,13/06/2026,Isla Harris,VIC,Online,Kenya AA,1,26.00,0.0
+112292,2026-06-14,Ethan Allen,SA,Online,Saltbush House Blend,3,$17.50,0%
+112293,14/06/2026,Hannah Wright,Vic,Online ,Paper Filters x100,1,9.50,0%
+112294,2026-06-14,Chloe Rossi,SA,Online ,Saltbush House Blend,1,$17.50,0.1
+112295,2026-06-14,  Matilda Kelly,South Australia,Online,Colombia Huila,3,22.00,0.0
+112304,15 Jun 2026,Aisha Wilson,QLD,Online,Colombia Huila,2,22.00,10%
+112304,2026-06-15,Aisha Wilson,QLD,Online,Guatemala Antigua,1,23.00,0.1
+112304,2026-06-15,Aisha Wilson,QLD,Online,Ethiopia Yirgacheffe,2,$24.00,10%
+112305,15/06/2026,Matilda Clarke,SA,Online,Saltbush House Blend,1,$17.50,10%
+112305,2026-06-15,Matilda Clarke,SA,Online,Morning Mallee Filter,2,19.50,10%
+112306,2026-06-15,Hannah Smith,SA,Online,PNG Highlands,1,22.00,0.0
+112306,15 Jun 2026,Hannah Smith,South Australia,Online,Sumatra Mandheling,2,23.00,0%
+112307,15 Jun 2026,Mia Patel,SA,Online,Saltbush House Blend,1,17.50,0%
+112307,2026-06-15,Mia Patel,SA,Online,Pour-Over Kit,1,$49.00,0.0
+112308,15/06/2026,Tom Allen,South Australia,Online,Night Shift Espresso,2,$18.50,10%
+112308,2026-06-15,Tom Allen,SA,Online,Saltbush House Blend,3,17.50,0.1
+112308,2026-06-15,tom allen ,SA,Online,Sumatra Mandheling,1,23.00,10%
+112309,15/06/2026,Charlotte Clarke,SA,Online,Night Shift Espresso,2,18.50,0.0
+112309,15/06/2026,Charlotte Clarke,SA,Online ,Decaf Swiss Water,1,19.50,0.0
+112309,2026-06-15,Charlotte Clarke,SA,Online,Night Shift Espresso 1kg,1,$59.00,0.0
+112310,15/06/2026,James Scott,WA,Online ,Night Shift Espresso,1,18.50,0.0
+112310,2026-06-15,James Scott,WA,Online,Morning Mallee Filter,2,19.50,0.0
+112310,2026-06-15,James Scott,WA,Online,Night Shift Espresso 1kg,2,$59.00,0.0
+112311,2026-06-15,The Daily Loaf,SA,Wholesale,Paper Filters x100,2,$9.50,0.1
+112312,2026-06-15,Night Owl Bar,SA,Wholesale,Wholesale Espresso 5kg,5,$255.00,10%
+112323,2026-06-16,Raj Singh,SA,Online,Ethiopia Yirgacheffe,1,$24.00,0%
+112323,2026-06-16,Raj Singh,SA,Online,Night Shift Espresso,1,18.50,0%
+112324,2026-06-16,Sophie Mitchell,SA,Online,Hand Grinder,2,95.00,0.0
+112324,16 Jun 2026,Sophie Mitchell,SA,Online,Night Shift Espresso,2,18.50,0%
+112325,2026-06-16,Raj Murphy,SA,Online,PNG Highlands,2,22.00,0%
+112325,2026-06-16,Raj Murphy,SA,Online,PNG Highlands,2,22.00,0%
+112326,2026-06-16,Ruby Patel,SA,Online,Colombia Huila,1,$22.00,0.0
+112327,16/06/2026,Priya Hall,SA,Online,Colombia Huila,1,$22.00,10%
+112327,16/06/2026,Priya Hall,SA,ONLINE,Decaf Swiss Water,2,19.50,0.1
+112333,2026-06-17,  Noah White,NT,Online,Saltbush House Blend,3,17.50,10%
+112334,2026-06-17,Henry White,SA,Online,Ethiopia Yirgacheffe,2,$24.00,10%
+112334,2026-06-17,Henry White,SA,Online ,Saltbush House Blend 1kg,2,$56.00,10%
+112335,17/06/2026,Leo Smith,SA,Online,Saltbush House Blend,2,17.50,0.0
+112335,2026-06-17,Leo Smith,SA,Online,Colombia Huila,1,$22.00,0.0
+112336,2026-06-17,Old Mill Café,SA,Wholesale,Wholesale House 5kg,5,245.00,0.1
+112337,17/06/2026,Two Magpies,SA,WHOLESALE,Wholesale Espresso 5kg,6,$255.00,10%
+112337,17/06/2026,Two Magpies,SA,Wholesale,Wholesale House 5kg,3,245.00,10%
+112338,2026-06-17,  Sunday Supply,SA,WHOLESALE,Wholesale House 5kg,6,245.00,0.1
+112345,2026-06-18,Ivy Brown,SA,Online,Saltbush House Blend,3,17.50,0.0
+112346,18/06/2026,ava hall ,ACT,Online,Night Shift Espresso,N/A,18.50,0%
+112347,2026-06-18,Max Young,SA,ONLINE,Keep Cup 12oz,1,32.00,0.0
+112348,18/06/2026,The Long Table,SA,Wholesale,Wholesale Espresso 5kg,6,$255.00,10%
+112348,2026-06-18,The Long Table,SA,Wholesale ,Wholesale House 5kg,6,$245.00,0.1
+112349,2026-06-18,Paper Plane Coffee,SA,Wholesale,Wholesale House 5kg,4,$245.00,0.1
+112357,19/06/2026,WEI CHEN,SA,Online,Ethiopia Yirgacheffe,3,24.00,0%
+112358,2026-06-19,Sam Hall,SA,Online,Keep Cup 12oz,1,32.00,0.0
+112359,2026-06-19,Sophie Brown,SA,Online,Morning Mallee Filter,1,19.50,10%
+112359,2026-06-19,Sophie Brown,SA,Online,PNG Highlands,2,22.00,10%
+112360,19 Jun 2026,Aisha Rossi,VIC,Online ,Saltbush House Blend,1,17.50,0.0
+112361,2026-06-19,James Kaur,NSW,Online,Night Shift Espresso,1,$18.50,0.1
+112362,2026-06-19,Hannah Murphy,SA,Online,Saltbush House Blend 1kg,1,56.00,0.0
+112362,19 Jun 2026,Hannah Murphy,South Australia,Online,Sumatra Mandheling,1,$23.00,0%
+112363,2026-06-19,HARRISON SMITH,SA,Online ,Decaf Swiss Water,1,19.50,10%
+112363,2026-06-19,Harrison Smith,SA,Online,Morning Mallee Filter,1,19.50,10%
+112363,2026-06-19,Harrison Smith,SA,Online,Night Shift Espresso,1,18.50,0.1
+112364,2026-06-19,Daniel Young,NSW,Online,Colombia Huila,3,22.00,10%
+112365,2026-06-19,Priya Hall,SA,Online,Colombia Huila,1,22.00,10%
+112366,19/06/2026,BLUEGUM KITCHEN,SA,Wholesale,Wholesale House 5kg,6,245.00,0.1
+112367,2026-06-19,Harbour Lights Café,SA,Wholesale,Wholesale Espresso 5kg,8,$255.00,10%
+112367,19/06/2026,Harbour Lights Café,South Australia,Wholesale ,Wholesale House 5kg,4,245.00,10%
+112368,19 Jun 2026,Two Magpies,South Australia,Wholesale,Wholesale Espresso 5kg,5,$255.00,0.1
+112368,19 Jun 2026,Two Magpies,SA,Wholesale,Wholesale House 5kg,5,$245.00,10%
+112382,2026-06-20,Priya Young,South Australia,Online,Night Shift Espresso,1,18.50,0.0
+112382,2026-06-20,Priya Young,SA,Online,PNG Highlands,1,$22.00,0.0
+112383,2026-06-20,Lucas Wright,SA,Online ,Saltbush House Blend,1,$17.50,0.0
+112384,20/06/2026,Mia Hall,Vic,Online,Decaf Swiss Water,1,$19.50,10%
+112384,2026-06-20,Mia Hall,VIC,Online,Keep Cup 12oz,2,$32.00,0.1
+112385,20 Jun 2026,Amelia Patel,ACT,Online,Kenya AA,N/A,26.00,0.0
+112386,20/06/2026,Matilda Clarke,SA,Online,Saltbush House Blend,3,17.50,0.1
+112393,21 Jun 2026,James White,SA,Online,Night Shift Espresso,1,$18.50,10%
+112393,2026-06-21,James White,South Australia,Online,Keep Cup 12oz,1,32.00,10%
+112393,21/06/2026,James White,SA,Online ,Saltbush House Blend,2,17.50,10%
+112394,2026-06-21,Grace Kaur,SA,Online,Guatemala Antigua,1,$23.00,0.0
+112394,2026-06-21,GRACE KAUR,SA,Online,Night Shift Espresso,3,$18.50,0%
+112395,21/06/2026,Daniel Brown,WA,Online ,Sumatra Mandheling,1,$23.00,0.1
+112395,2026-06-21,Daniel Brown,WA,Online,Saltbush House Blend,2,$17.50,0.1
+112395,2026-06-21,Daniel Brown,WA,Online,Saltbush House Blend,2,$17.50,0.1
+112396,2026-06-21,Daniel Brown,WA,Online,Morning Mallee Filter,1,$19.50,10%
+112396,21 Jun 2026,Daniel Brown,WA,Online,Night Shift Espresso,2,$18.50,0.1
+112397,2026-06-21,Sam Mitchell,Vic,Online,Ethiopia Yirgacheffe,N/A,24.00,0%
+112397,21/06/2026,Sam Mitchell,VIC,Online,Morning Mallee Filter,2,19.50,0%
+112397,21/06/2026,Sam Mitchell,VIC,Online,Night Shift Espresso,2,18.50,0.0
+112406,2026-06-22,Archie Taylor,SA,Online,Morning Mallee Filter,1,$19.50,10%
+112406,2026-06-22,Archie Taylor,SA,Online ,Colombia Huila,1,22.00,0.1
+112407,22/06/2026,Aisha Chen,SA,Online,Night Shift Espresso,3,$18.50,0%
+112408,2026-06-22,Tom Taylor,SA,ONLINE,Morning Mallee Filter,1,19.50,0.1
+112409,2026-06-22,NOAH DAVIES,VIC,Online,Saltbush House Blend,1,17.50,0.1
+112410,22/06/2026,Amelia White,SA,Online,Guatemala Antigua,1,$23.00,0%
+112410,2026-06-22,Amelia White,South Australia,Online,PNG Highlands,2,22.00,0%
+112411,22/06/2026,Harrison Scott,SA,Online,Saltbush House Blend,-1,17.50,0%
+112411,22 Jun 2026,Harrison Scott,SA,Online,Morning Mallee Filter,3,19.50,0%
+112412,2026-06-22,Charlotte Hall,SA,Online,Stovetop Moka Pot,1,45.00,0%
+112413,22/06/2026,Isla Patel,QLD,Online,Saltbush House Blend,1,17.50,0%
+112413,22/06/2026,Isla Patel,QLD,Online,Ethiopia Yirgacheffe,2,24.00,0.0
+112414,22/06/2026,Lucas Brown,SA,Online ,Saltbush House Blend,1,$17.50,0.0
+112414,22/06/2026,Lucas Brown,SA,Online ,Saltbush House Blend 1kg,1,56.00,0%
+112415,22 Jun 2026,ELLA LEE,SA,Online ,Morning Mallee Filter,2,19.50,0.0
+112416,2026-06-22,Priya Clarke,SA,Online,Saltbush House Blend,2,17.50,0.1
+112417,2026-06-22,Bluegum Kitchen,SA,Wholesale,Wholesale House 5kg,8,245.00,10%
+112417,2026-06-22,Bluegum Kitchen,SA,Wholesale,Wholesale Espresso 5kg,6,$255.00,0.1
+112418,22/06/2026,,SA,Wholesale,Wholesale House 5kg,5,245.00,10%
+112418,22 Jun 2026,  The Grind Room,South Australia,WHOLESALE,Paper Filters x100,3,$9.50,0.1
+112419,22 Jun 2026,Paper Plane Coffee,South Australia,Wholesale,Wholesale Espresso 5kg,7,$255.00,10%
+112419,22/06/2026,Paper Plane Coffee,SA,Wholesale,Paper Filters x100,2,9.50,0.1
+112425,2026-06-23,Max Allen,SA,Online,Pour-Over Kit,1,49.00,0.0
+112426,2026-06-23,Henry Chen,SA,Online,PNG Highlands,2,22.00,0.1
+112426,23/06/2026,Henry Chen,South Australia,Online,Sumatra Mandheling,2,$23.00,0.1
+112426,2026-06-23,Henry Chen,SA,Online,Night Shift Espresso,1,18.50,0.1
+112427,2026-06-23,Matilda Clarke,SA,ONLINE,Keep Cup 12oz,1,32.00,0.1
+112428,23 Jun 2026,James King,SA,Online,Keep Cup 12oz,2,$32.00,0%
+112428,2026-06-23,JAMES KING,SA,Online,Guatemala Antigua,3,23.00,0%
+112429,23/06/2026,Liam Thompson,South Australia,Online ,Decaf Swiss Water,3,$19.50,0.1
+112429,2026-06-23,LIAM THOMPSON,SA,Online,Sumatra Mandheling,2,23.00,0.1
+112429,2026-06-23,Liam Thompson,SA,Online,Saltbush House Blend 1kg,2,$56.00,0.1
+112430,2026-06-23,Wei Chen,SA,Online,Saltbush House Blend 1kg,3,56.00,0%
+112430,23/06/2026,Wei Chen,SA,Online ,Colombia Huila,1,22.00,0.0
+112430,2026-06-23,Wei Chen,SA,Online,Saltbush House Blend 1kg,3,56.00,0%
+112431,2026-06-23,Noah Martin,SA,Online,Saltbush House Blend,1,17.50,0%
+112439,24/06/2026,Sophie Brown,SA,Online,Saltbush House Blend 1kg,3,$56.00,0.1
+112440,2026-06-24,  Daniel Wright,SA,Online,Decaf Swiss Water,1,$19.50,0.1
+112441,24/06/2026,Daniel Wright,SA,ONLINE,Colombia Huila,2,$22.00,10%
+112442,2026-06-24,Noah Davies,Vic,Online,Ethiopia Yirgacheffe,2,24.00,0.1
+112443,24/06/2026,Ben Kaur,TAS,Online,Saltbush House Blend,1,17.50,0%
+112443,2026-06-24,Ben Kaur,TAS,Online,Colombia Huila,2,22.00,0.0
+112443,2026-06-24,Ben Kaur,TAS,Online,Decaf Swiss Water,2,19.50,0%
+112444,2026-06-24,  Mei Chen,NSW,Online,Guatemala Antigua,2,23.00,0%
+112445,2026-06-24,PRIYA MITCHELL,VIC,Online,Morning Mallee Filter,1,19.50,10%
+112445,2026-06-24,Priya Mitchell,Vic,Online,Colombia Huila,2,22.00,0.1
+112445,2026-06-24,Priya Mitchell,VIC,Online,Sumatra Mandheling,N/A,23.00,0.1
+112446,24/06/2026,Archie Davies,SA,Online,Kenya AA,1,26.00,0.0
+112447,2026-06-24,Salt & Ash,SA,Wholesale,Wholesale House 5kg,7,245.00,0.1
+112448,2026-06-24,SUNDAY SUPPLY,South Australia,Wholesale,Wholesale Espresso 5kg,7,255.00,0.1
+112449,2026-06-24,  Coast Road Kiosk,SA,Wholesale,Wholesale Espresso 5kg,8,255.00,0.1
+112449,2026-06-24,Coast Road Kiosk,SA,Wholesale,Wholesale House 5kg,4,245.00,10%
+112458,2026-06-25,Chloe Nguyen,SA,Online,PNG Highlands,2,$22.00,0%
+112459,2026-06-25,Hannah Patel,SA,Online,Colombia Huila,1,22.00,0.1
+112460,25/06/2026,Henry Papadopoulos,SA,Online,Kenya AA,2,$26.00,0.1
+112460,2026-06-25,  Henry Papadopoulos,SA,Online,Morning Mallee Filter,1,$19.50,10%
+112461,25/06/2026,Liam Rossi,SA,Online ,Keep Cup 12oz,1,32.00,0.0
+112461,2026-06-25,Liam Rossi,South Australia,Online,Night Shift Espresso,1,18.50,0.0
+112461,2026-06-25,Liam Rossi,SA,Online,Ethiopia Yirgacheffe,1,24.00,0%
+112462,2026-06-25,Hannah Papadopoulos,SA,Online,Saltbush House Blend,2,$17.50,0.1
+112463,25/06/2026,Sophie Clarke,TAS,Online,PNG Highlands,1,22.00,0.0
+112477,2026-06-26,Lily Nguyen,SA,Online,Decaf Swiss Water,1,19.50,0.0
+112477,2026-06-26,Lily Nguyen,SA,Online,Stovetop Moka Pot,2,45.00,0%
+112477,2026-06-26,Lily Nguyen,SA,Online,Decaf Swiss Water,1,19.50,0.0
+112478,26/06/2026,Priya Mitchell,VIC,Online,Ethiopia Yirgacheffe,2,$24.00,10%
+112479,2026-06-26,Olivia Harris,SA,Online,Guatemala Antigua,1,23.00,0%
+112479,26/06/2026,Olivia Harris,SA,ONLINE,Stovetop Moka Pot,1,45.00,0%
+112479,2026-06-26,Olivia Harris,SA,Online,Paper Filters x100,1,9.50,0%
+112480,26/06/2026,Ethan Scott,SA,Online ,Decaf Swiss Water,1,$19.50,0.0
+112480,26/06/2026,Ethan Scott,South Australia,Online,Saltbush House Blend,2,17.50,0.0
+112481,26 Jun 2026,Jack White,SA,Online,Saltbush House Blend,1,17.50,10%
+112481,26 Jun 2026,Jack White,SA,Online,Colombia Huila,2,22.00,0.1
+112481,26/06/2026,,SA,Online,Decaf Swiss Water,1,19.50,0.1
+112482,2026-06-26,Wei Martin,SA,Online ,PNG Highlands,2,22.00,0.0
+112482,26/06/2026,Wei Martin,SA,Online,Sumatra Mandheling,2,23.00,0.0
+112482,26/06/2026,Wei Martin,SA,Online,Paper Filters x100,1,$9.50,0.0
+112483,2026-06-26,Jack Davies,QLD,Online,Morning Mallee Filter,1,19.50,0%
+112484,26 Jun 2026,William Papadopoulos,SA,Online,Saltbush House Blend 1kg,2,$56.00,0.1
+112485,2026-06-26,MORNING GLORY EATERY,SA,WHOLESALE,Paper Filters x100,4,$9.50,10%
+112486,2026-06-26,the grind room ,SA,Wholesale,Paper Filters x100,2,9.50,0.1
+112486,26/06/2026,The Grind Room,SA,Wholesale,Wholesale House 5kg,2,245.00,0.1
+112487,2026-06-26,  Paper Plane Coffee,SA,Wholesale,Wholesale Espresso 5kg,4,$255.00,0.1
+112488,2026-06-26,Coast Road Kiosk,SA,Wholesale,Paper Filters x100,4,9.50,0.1
+112494,27/06/2026,Sophie Clarke,TAS,Online,PNG Highlands,2,$22.00,0%
+112494,2026-06-27,Sophie Clarke,TAS,Online,Decaf Swiss Water,3,19.50,0.0
+112495,2026-06-27,Ella Lee,SA,Online,Guatemala Antigua,1,23.00,0%
+112495,2026-06-27,Ella Lee,SA,Online,Saltbush House Blend,2,$17.50,0%
+112496,27 Jun 2026,Mia Papadopoulos,SA,Online,Saltbush House Blend 1kg,1,56.00,0%
+112496,27 Jun 2026,MIA PAPADOPOULOS,SA,Online,Night Shift Espresso 1kg,2,$59.00,0.0
+112497,27/06/2026,Sophie King,SA,Online,Night Shift Espresso,N/A,$18.50,0%
+112498,2026-06-27,Amelia Nguyen,South Australia,Online ,Colombia Huila,2,22.00,0.0
+112509,28/06/2026,Tom Scott,NSW,Online,Sumatra Mandheling,1,23.00,0.0
+112509,2026-06-28,Tom Scott,NSW,Online,Saltbush House Blend,2,17.50,0.0
+112510,28/06/2026,Daniel Wright,SA,Online,Saltbush House Blend 1kg,3,56.00,0.1
+112510,28/06/2026,Daniel Wright,SA,Online,Saltbush House Blend 1kg,3,56.00,0.1
+112511,2026-06-28,Chloe Nguyen,VIC,Online,Decaf Swiss Water,1,$19.50,10%
+112512,2026-06-28,PRIYA CLARKE,South Australia,Online,Sumatra Mandheling,3,$23.00,0.1
+112512,28/06/2026,Priya Clarke,SA,Online,PNG Highlands,1,22.00,0.1
+112513,2026-06-28,ruby mitchell ,ACT,Online ,PNG Highlands,1,22.00,0.1
+112513,28/06/2026,Ruby Mitchell,ACT,Online,Kenya AA,1,$26.00,10%
+112514,2026-06-28,TOM SINGH,SA,ONLINE,Morning Mallee Filter,3,$19.50,0%
+112514,2026-06-28,Tom Singh,SA,Online,Saltbush House Blend,2,$17.50,0.0
+112525,2026-06-29,Priya Allen,SA,Online,Guatemala Antigua,2,$23.00,0%
+112525,2026-06-29,Priya Allen,SA,Online ,Colombia Huila,1,22.00,0%
+112525,29/06/2026,Priya Allen,SA,Online,Saltbush House Blend 1kg,2,56.00,0%
+112526,29/06/2026,Mia Allen,QLD,Online,Saltbush House Blend 1kg,1,$56.00,0.1
+112527,29/06/2026,Priya Hall,SA,Online,Stovetop Moka Pot,1,45.00,10%
+112527,2026-06-29,Priya Hall,SA,Online,Saltbush House Blend 1kg,1,56.00,0.1
+112527,2026-06-29,Priya Hall,SA,Online,Saltbush House Blend,2,$17.50,10%
+112528,2026-06-29,Raj Mitchell,SA,Online,PNG Highlands,1,$22.00,0.1
+112529,2026-06-29,The Long Table,SA,Wholesale,Wholesale House 5kg,3,245.00,0.1
+112535,30/06/2026,Henry Rossi,SA,Online,Night Shift Espresso 1kg,2,$59.00,0.0
+112535,2026-06-30,Henry Rossi,South Australia,Online,Sumatra Mandheling,1,$23.00,0%
+112536,30/06/2026,Lily Mitchell,SA,Online,Saltbush House Blend,1,17.50,0%
+112536,2026-06-30,Lily Mitchell,SA,Online,Morning Mallee Filter,1,$19.50,0.0
+112537,30/06/2026,James King,SA,Online,Keep Cup 12oz,1,32.00,0%
+112537,2026-06-30,James King,South Australia,Online,Saltbush House Blend,1,17.50,0.0
+112538,30 Jun 2026,Ella Brown,SA,Online,Decaf Swiss Water,2,$19.50,0.0
+112539,2026-06-30,Amelia Singh,South Australia,Online,Keep Cup 12oz,1,32.00,0.0
+112539,30/06/2026,Amelia Singh,SA,ONLINE,Guatemala Antigua,1,23.00,0.0
+112539,2026-06-30,  Amelia Singh,South Australia,Online,Night Shift Espresso,3,18.50,0%
+112540,2026-06-30,William Papadopoulos,South Australia,Online,Paper Filters x100,1,9.50,0%
+112541,30 Jun 2026,Sophie Harris,South Australia,Online,Guatemala Antigua,1,$23.00,10%
+112541,2026-06-30,SOPHIE HARRIS,South Australia,Online,Night Shift Espresso,2,$18.50,0.1
+112542,2026-06-30,LIAM THOMPSON,SA,ONLINE,Colombia Huila,1,22.00,10%
+112542,30/06/2026,Liam Thompson,SA,Online,Hand Grinder,1,$95.00,10%
+112543,2026-06-30,banksia brew ,SA,Wholesale,Wholesale House 5kg,7,245.00,0.1
+112543,2026-06-30,banksia brew ,SA,Wholesale,Wholesale House 5kg,7,245.00,0.1

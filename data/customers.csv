@@ -1,0 +1,1321 @@
+customer_id,customer_name,suburb,state,segment,signup_date,subscriber
+C1001,Noah Young,Glenelg,SA,Retail,2021-03-06,False
+C1002,Mia Martin,Darwin,NT,Retail,2021-03-14,True
+C1003,Lily Smith,Geelong,VIC,Retail,2021-03-20,True
+C1004,Charlotte Taylor,Hobart,TAS,Retail,2021-03-24,False
+C1005,William Thompson,Kent Town,SA,Retail,2021-03-24,False
+C1006,Zoe Anderson,Stirling,SA,Retail,2021-03-25,False
+C1007,James Allen,Brighton,SA,Retail,2021-03-27,False
+C1008,Henry Papadopoulos,Port Adelaide,SA,Retail,2021-03-28,False
+C1009,Oliver Anderson,Port Adelaide,SA,Retail,2021-03-29,False
+C1010,Aisha White,Burnside,SA,Retail,2021-04-02,False
+C1011,Thomas Nguyen,Unley,SA,Retail,2021-04-09,False
+C1012,Charlotte Rossi,Magill,SA,Retail,2021-04-13,False
+C1013,Amelia Nguyen,Glenelg,SA,Retail,2021-04-22,False
+C1014,Priya Chen,Fremantle,WA,Retail,2021-04-23,False
+C1015,Oliver King,Subiaco,WA,Retail,2021-05-04,False
+C1016,Leo Lee,Prospect,SA,Retail,2021-05-05,False
+C1017,Grace Brown,Unley,SA,Retail,2021-05-07,False
+C1018,Olivia Walker,Unley,SA,Retail,2021-05-12,True
+C1019,Archie Ryan,Fremantle,WA,Retail,2021-05-16,False
+C1020,Archie Allen,Prospect,SA,Retail,2021-05-16,False
+C1021,Wei Nguyen,Norwood,SA,Retail,2021-05-20,True
+C1022,Sophie Scott,Norwood,SA,Retail,2021-05-26,False
+C1023,Chloe Nguyen,Fitzroy,VIC,Retail,2021-05-30,True
+C1024,Oliver Martin,Darwin,NT,Retail,2021-06-02,False
+C1025,Aisha Chen,Newtown,NSW,Retail,2021-06-02,False
+C1026,Oliver Taylor,Kent Town,SA,Retail,2021-06-04,False
+C1027,Raj King,Stirling,SA,Retail,2021-06-06,False
+C1028,Harrison Kelly,Burnside,SA,Retail,2021-06-08,False
+C1029,Charlotte Scott,Magill,SA,Retail,2021-06-23,False
+C1030,Ethan Allen,Kent Town,SA,Retail,2021-06-25,False
+C1031,Leo Lee,Kent Town,SA,Retail,2021-06-28,False
+C1032,Lucas White,Stirling,SA,Retail,2021-07-07,False
+C1033,Max Mitchell,Magill,SA,Retail,2021-07-07,False
+C1034,Charlotte Wilson,Port Adelaide,SA,Retail,2021-07-09,False
+C1035,Noah Taylor,Glenelg,SA,Retail,2021-07-11,False
+C1036,Lily Wilson,Kent Town,SA,Retail,2021-07-12,False
+C1037,Ella Murphy,Magill,SA,Retail,2021-07-13,False
+C1038,Ethan Ryan,Stirling,SA,Retail,2021-07-13,False
+C1039,Ivy Thompson,Burnside,SA,Retail,2021-07-15,False
+C1040,Noah Ryan,Port Adelaide,SA,Retail,2021-07-19,False
+C1041,Ben Hall,Prospect,SA,Retail,2021-07-21,False
+C1042,Raj Wilson,Glenelg,SA,Retail,2021-07-28,True
+C1043,Ruby Allen,Norwood,SA,Retail,2021-07-30,False
+C1044,Henry Mitchell,Unley,SA,Retail,2021-07-30,True
+C1045,Aisha Lee,Semaphore,SA,Retail,2021-07-30,False
+C1046,Amelia Patel,Kent Town,SA,Retail,2021-08-08,True
+C1047,Tom Smith,Magill,SA,Retail,2021-08-08,False
+C1048,Tom Anderson,Fitzroy,VIC,Retail,2021-08-09,True
+C1049,Nina White,Brighton,SA,Retail,2021-08-11,True
+C1050,Priya Mitchell,Geelong,VIC,Retail,2021-08-19,True
+C1051,Isla Young,Kent Town,SA,Retail,2021-08-20,False
+C1052,Isla Hall,Stirling,SA,Retail,2021-08-23,False
+C1053,Sam Smith,Fremantle,WA,Retail,2021-08-25,False
+C1054,Ivy Hall,Glenelg,SA,Retail,2021-08-29,True
+C1055,Hannah Mitchell,Semaphore,SA,Retail,2021-09-01,True
+C1056,Zoe Martin,Semaphore,SA,Retail,2021-09-07,False
+C1057,Harrison Kaur,Subiaco,WA,Retail,2021-09-08,True
+C1058,Daniel Ryan,Semaphore,SA,Retail,2021-09-13,True
+C1059,Mia Anderson,Subiaco,WA,Retail,2021-09-15,False
+C1060,Grace Singh,Braddon,ACT,Retail,2021-09-18,False
+C1061,Nina King,Glenelg,SA,Retail,2021-09-23,False
+C1062,Liam King,Semaphore,SA,Retail,2021-09-23,False
+C1063,Lily Young,Parramatta,NSW,Retail,2021-09-26,False
+C1064,James Martin,Hobart,TAS,Retail,2021-09-29,False
+C1065,Wei Kelly,Semaphore,SA,Retail,2021-10-05,False
+C1066,Jack Wilson,Newtown,NSW,Retail,2021-10-19,False
+C1067,James Singh,Magill,SA,Retail,2021-10-24,False
+C1068,Henry Patel,Unley,SA,Retail,2021-10-24,False
+C1069,Lily Rossi,Prospect,SA,Retail,2021-10-26,False
+C1070,Henry Scott,Burnside,SA,Retail,2021-10-28,True
+C1071,Isla Harris,Geelong,VIC,Retail,2021-10-31,False
+C1072,Sam Hall,Unley,SA,Retail,2021-11-11,False
+C1073,Jack Ryan,Semaphore,SA,Retail,2021-11-12,True
+C1074,Mia Davies,Brighton,SA,Retail,2021-11-15,False
+C1075,Amelia Nguyen,Prospect,SA,Retail,2021-11-18,False
+C1076,Priya Ryan,Prospect,SA,Retail,2021-11-27,False
+C1077,Mei Kaur,Prospect,SA,Retail,2021-11-29,False
+C1078,Lucas Hall,Glenelg,SA,Retail,2021-12-04,True
+C1079,Daniel Wright,Norwood,SA,Retail,2021-12-06,False
+C1080,Thomas Davies,Semaphore,SA,Retail,2021-12-07,False
+C1081,Ben Hall,Kent Town,SA,Retail,2021-12-11,True
+C1082,Henry Singh,New Farm,QLD,Retail,2021-12-12,False
+C1083,Isla Ryan,Semaphore,SA,Retail,2021-12-12,True
+C1084,Liam Walker,Mawson Lakes,SA,Retail,2021-12-15,True
+C1085,William Young,Port Adelaide,SA,Retail,2021-12-20,False
+C1086,Raj Singh,Brighton,SA,Retail,2021-12-26,False
+C1087,James Murphy,Darwin,NT,Retail,2022-01-02,False
+C1088,Mei Smith,Brunswick,VIC,Retail,2022-01-05,False
+C1089,Daniel King,Magill,SA,Retail,2022-01-08,True
+C1090,Sam Hall,Fremantle,WA,Retail,2022-01-09,False
+C1091,Mia Scott,Mawson Lakes,SA,Retail,2022-01-13,False
+C1092,Chloe Harris,Kent Town,SA,Retail,2022-01-13,False
+C1093,Sophie Wright,Unley,SA,Retail,2022-01-14,False
+C1094,Jack Clarke,New Farm,QLD,Retail,2022-01-21,False
+C1095,Charlotte Wright,Parramatta,NSW,Retail,2022-01-22,True
+C1096,Nina Scott,Mawson Lakes,SA,Retail,2022-01-25,True
+C1097,Lily Kaur,Burnside,SA,Retail,2022-01-26,False
+C1098,Mia White,Glenelg,SA,Retail,2022-01-28,False
+C1099,Tom Davies,Unley,SA,Retail,2022-01-30,True
+C1100,Daniel Rossi,Mawson Lakes,SA,Retail,2022-01-30,False
+C1101,Olivia Martin,Unley,SA,Retail,2022-02-07,True
+C1102,Isla Patel,New Farm,QLD,Retail,2022-02-11,False
+C1103,Henry Martin,Unley,SA,Retail,2022-02-18,False
+C1104,William Anderson,Semaphore,SA,Retail,2022-02-20,False
+C1105,Harrison Wilson,Magill,SA,Retail,2022-03-03,False
+C1106,Matilda Singh,Burnside,SA,Retail,2022-03-04,True
+C1107,Max Patel,Prospect,SA,Retail,2022-03-14,False
+C1108,Ivy Singh,Burnside,SA,Retail,2022-03-22,False
+C1109,Priya Clarke,Norwood,SA,Retail,2022-03-26,False
+C1110,Ethan Nguyen,Glenelg,SA,Retail,2022-03-31,False
+C1111,Jack Murphy,Hobart,TAS,Retail,2022-04-01,True
+C1112,Chloe Ryan,Glenelg,SA,Retail,2022-04-11,False
+C1113,Priya Patel,Parramatta,NSW,Retail,2022-04-12,False
+C1114,Ava White,Brunswick,VIC,Retail,2022-04-17,False
+C1115,Nina Chen,Semaphore,SA,Retail,2022-04-20,False
+C1116,Harrison Mitchell,Darwin,NT,Retail,2022-04-20,True
+C1117,Olivia Rossi,Kent Town,SA,Retail,2022-04-24,False
+C1118,Matilda Ryan,Brighton,SA,Retail,2022-05-07,False
+C1119,Henry Taylor,Norwood,SA,Retail,2022-05-09,False
+C1120,Mia Young,Mawson Lakes,SA,Retail,2022-05-24,False
+C1121,Harrison Wilson,Stirling,SA,Retail,2022-05-30,False
+C1122,Thomas Walker,Semaphore,SA,Retail,2022-06-25,False
+C1123,Isla Wilson,Stirling,SA,Retail,2022-06-30,True
+C1124,Ivy Kaur,Braddon,ACT,Retail,2022-07-06,False
+C1125,Amelia Harris,Stirling,SA,Retail,2022-07-09,False
+C1126,Grace Clarke,Norwood,SA,Retail,2022-07-10,False
+C1127,James Wilson,Subiaco,WA,Retail,2022-07-16,False
+C1128,Mia Singh,Port Adelaide,SA,Retail,2022-07-26,True
+C1129,Mia White,Kent Town,SA,Retail,2022-07-26,False
+C1130,Sophie King,Port Adelaide,SA,Retail,2022-08-01,False
+C1131,Leo Kaur,Semaphore,SA,Retail,2022-08-03,False
+C1132,James Chen,Unley,SA,Retail,2022-08-05,True
+C1133,Wei Kaur,Mawson Lakes,SA,Retail,2022-08-06,False
+C1134,Sam Martin,Stirling,SA,Retail,2022-08-09,False
+C1135,Mei King,Mawson Lakes,SA,Retail,2022-08-14,False
+C1136,Archie Clarke,Port Adelaide,SA,Retail,2022-08-20,False
+C1137,Ivy Nguyen,Burnside,SA,Retail,2022-08-23,False
+C1138,Thomas Clarke,Port Adelaide,SA,Retail,2022-08-29,False
+C1139,Isla Thompson,Magill,SA,Retail,2022-09-02,False
+C1140,Amelia Walker,Brighton,SA,Retail,2022-09-10,True
+C1141,Wei Brown,Port Adelaide,SA,Retail,2022-09-13,False
+C1142,Harrison Clarke,Magill,SA,Retail,2022-09-14,False
+C1143,Jack Murphy,Magill,SA,Retail,2022-09-17,False
+C1144,Amelia Patel,Braddon,ACT,Retail,2022-09-17,False
+C1145,Aisha Taylor,Unley,SA,Retail,2022-09-18,False
+C1146,Mei Murphy,Burnside,SA,Retail,2022-09-23,False
+C1147,Oliver White,Parramatta,NSW,Retail,2022-09-27,False
+C1148,Ava Hall,Braddon,ACT,Retail,2022-09-28,False
+C1149,Thomas Kaur,Semaphore,SA,Retail,2022-09-29,False
+C1150,Mei Patel,Subiaco,WA,Retail,2022-10-01,False
+C1151,Daniel Patel,Stirling,SA,Retail,2022-10-02,False
+C1152,Priya Smith,Glenelg,SA,Retail,2022-10-09,False
+C1153,Matilda Anderson,Norwood,SA,Retail,2022-10-10,False
+C1154,Ava Walker,Kent Town,SA,Retail,2022-10-10,False
+C1155,Priya Harris,Unley,SA,Retail,2022-10-12,False
+C1156,Noah Singh,Burnside,SA,Retail,2022-10-18,True
+C1157,Matilda Singh,Magill,SA,Retail,2022-10-20,False
+C1158,Matilda Kelly,Magill,SA,Retail,2022-10-25,False
+C1159,Noah Kelly,Semaphore,SA,Retail,2022-10-26,False
+C1160,Wei Mitchell,New Farm,QLD,Retail,2022-11-01,True
+C1161,Daniel Kaur,Brighton,SA,Retail,2022-11-01,False
+C1162,Wei Chen,Geelong,VIC,Retail,2022-11-02,False
+C1163,Sam Lee,Magill,SA,Retail,2022-11-02,False
+C1164,Chloe Rossi,Stirling,SA,Retail,2022-11-14,False
+C1165,William Papadopoulos,Prospect,SA,Retail,2022-11-18,True
+C1166,Mia Patel,Magill,SA,Retail,2022-11-25,False
+C1167,Tom Ryan,Brighton,SA,Retail,2022-11-28,False
+C1168,Priya Taylor,Norwood,SA,Retail,2022-12-02,True
+C1169,Harrison Martin,Stirling,SA,Retail,2022-12-03,True
+C1170,Lucas Wilson,Brighton,SA,Retail,2022-12-06,False
+C1171,Charlotte White,Fremantle,WA,Retail,2022-12-07,False
+C1172,Raj Hall,Norwood,SA,Retail,2022-12-07,False
+C1173,Henry Young,Unley,SA,Retail,2022-12-09,True
+C1174,Priya Patel,Glenelg,SA,Retail,2022-12-16,False
+C1175,Amelia White,Hobart,TAS,Retail,2022-12-18,False
+C1176,Charlotte Young,Mawson Lakes,SA,Retail,2022-12-19,False
+C1177,Daniel Nguyen,New Farm,QLD,Retail,2023-01-02,True
+C1178,Tom Ryan,Norwood,SA,Retail,2023-01-02,False
+C1179,Mei Kelly,Geelong,VIC,Retail,2023-01-19,True
+C1180,Aisha Taylor,Unley,SA,Retail,2023-01-26,False
+C1181,Ruby Davies,Prospect,SA,Retail,2023-01-27,False
+C1182,William Clarke,Kent Town,SA,Retail,2023-01-30,False
+C1183,Archie Kaur,Brighton,SA,Retail,2023-01-31,False
+C1184,Liam Wright,Hobart,TAS,Retail,2023-02-03,False
+C1185,Olivia Brown,Norwood,SA,Retail,2023-02-04,False
+C1186,Matilda Patel,Stirling,SA,Retail,2023-02-05,False
+C1187,Grace White,Kent Town,SA,Retail,2023-02-09,True
+C1188,Hannah Wilson,Glenelg,SA,Retail,2023-02-10,False
+C1189,James Singh,Fitzroy,VIC,Retail,2023-02-15,False
+C1190,Amelia King,Glenelg,SA,Retail,2023-02-17,False
+C1191,Max Ryan,Mawson Lakes,SA,Retail,2023-02-28,True
+C1192,Ben Allen,Prospect,SA,Retail,2023-03-05,False
+C1193,Nina Kelly,Glenelg,SA,Retail,2023-03-13,False
+C1194,Ella Scott,Prospect,SA,Retail,2023-03-23,True
+C1195,Aisha Brown,Port Adelaide,SA,Retail,2023-03-29,False
+C1196,Leo Smith,Brighton,SA,Retail,2023-04-02,False
+C1197,Charlotte Papadopoulos,Brunswick,VIC,Retail,2023-04-03,True
+C1198,Liam Wilson,Brighton,SA,Retail,2023-04-03,True
+C1199,Oliver Chen,Norwood,SA,Retail,2023-04-06,False
+C1200,Ethan Singh,Darwin,NT,Retail,2023-04-07,True
+C1201,James Chen,Fremantle,WA,Retail,2023-04-11,False
+C1202,Ben Thompson,Brighton,SA,Retail,2023-04-12,True
+C1203,Ella Smith,Kent Town,SA,Retail,2023-04-15,False
+C1204,Leo Chen,Newtown,NSW,Retail,2023-04-15,True
+C1205,Isla Hall,Hobart,TAS,Retail,2023-04-17,False
+C1206,Ethan Martin,Burnside,SA,Retail,2023-04-19,False
+C1207,Sam Kelly,Fremantle,WA,Retail,2023-04-23,True
+C1208,Ava Wright,Geelong,VIC,Retail,2023-04-30,False
+C1209,Ethan Nguyen,Parramatta,NSW,Retail,2023-05-16,False
+C1210,Matilda Thompson,Newtown,NSW,Retail,2023-05-20,True
+C1211,Priya Walker,Brighton,SA,Retail,2023-05-21,False
+C1212,Ruby Mitchell,Braddon,ACT,Retail,2023-05-22,True
+C1213,Zoe Scott,Mawson Lakes,SA,Retail,2023-05-24,False
+C1214,Mia Smith,Port Adelaide,SA,Retail,2023-05-26,False
+C1215,William Anderson,Newtown,NSW,Retail,2023-05-27,False
+C1216,Sam Hall,Burnside,SA,Retail,2023-06-01,False
+C1217,Mia Mitchell,Semaphore,SA,Retail,2023-06-07,False
+C1218,Leo Lee,Unley,SA,Retail,2023-06-10,False
+C1219,Ben Chen,Port Adelaide,SA,Retail,2023-06-10,False
+C1220,Ivy Chen,Hobart,TAS,Retail,2023-06-13,False
+C1221,James Murphy,Fitzroy,VIC,Retail,2023-06-14,False
+C1222,Max Murphy,Darwin,NT,Retail,2023-07-02,False
+W201,Morning Glory Eatery,Prospect,SA,Wholesale,2023-07-03,False
+C1223,Ruby White,Port Adelaide,SA,Retail,2023-07-08,True
+C1224,Matilda Mitchell,Semaphore,SA,Retail,2023-07-15,False
+C1225,Ella Taylor,Magill,SA,Retail,2023-07-17,False
+C1226,Sophie Hall,Prospect,SA,Retail,2023-07-19,False
+C1227,Lucas Kelly,Hobart,TAS,Retail,2023-07-20,False
+W202,Salt & Ash,Stirling,SA,Wholesale,2023-07-20,False
+C1228,Isla Taylor,New Farm,QLD,Retail,2023-07-21,True
+C1229,Jack Brown,Prospect,SA,Retail,2023-07-25,False
+W203,Bluegum Kitchen,Norwood,SA,Wholesale,2023-07-25,False
+C1230,Ben Nguyen,Fremantle,WA,Retail,2023-07-26,False
+C1231,Ben Lee,Burnside,SA,Retail,2023-07-30,False
+C1232,Priya Clarke,Prospect,SA,Retail,2023-07-31,True
+C1233,Ben Kaur,Prospect,SA,Retail,2023-07-31,False
+C1234,Ella Nguyen,Mawson Lakes,SA,Retail,2023-08-02,False
+C1235,Jack White,Prospect,SA,Retail,2023-08-05,False
+C1236,Mia Hall,Semaphore,SA,Retail,2023-08-06,False
+C1237,Oliver Ryan,Brighton,SA,Retail,2023-08-06,False
+C1238,Aisha Wilson,Stirling,SA,Retail,2023-08-10,False
+C1239,Sophie Wright,Mawson Lakes,SA,Retail,2023-08-10,False
+C1240,Ruby Scott,Kent Town,SA,Retail,2023-08-11,False
+W204,The Daily Loaf,Port Adelaide,SA,Wholesale,2023-08-13,False
+C1241,Amelia Murphy,Burnside,SA,Retail,2023-08-15,False
+C1242,Aisha Rossi,Unley,SA,Retail,2023-08-17,False
+C1243,Max Allen,Subiaco,WA,Retail,2023-08-17,False
+C1244,Thomas Young,Magill,SA,Retail,2023-08-17,False
+C1245,Charlotte Thompson,Braddon,ACT,Retail,2023-08-18,False
+C1246,Olivia Murphy,Port Adelaide,SA,Retail,2023-08-19,False
+C1247,Matilda Papadopoulos,Fremantle,WA,Retail,2023-08-20,False
+C1248,Mia Wright,Geelong,VIC,Retail,2023-08-20,False
+C1249,James Nguyen,Unley,SA,Retail,2023-08-24,False
+C1250,Liam Rossi,Fitzroy,VIC,Retail,2023-08-26,False
+C1251,Wei White,Kent Town,SA,Retail,2023-08-27,False
+C1252,Jack Kaur,Mawson Lakes,SA,Retail,2023-08-29,True
+C1253,Chloe Kelly,Glenelg,SA,Retail,2023-08-30,True
+C1254,Oliver Anderson,Fremantle,WA,Retail,2023-08-30,False
+C1255,Ethan Taylor,Unley,SA,Retail,2023-08-30,False
+C1256,Mei Anderson,Magill,SA,Retail,2023-08-31,False
+C1257,Sam Kaur,Hobart,TAS,Retail,2023-09-02,False
+C1258,Tom Singh,Magill,SA,Retail,2023-09-04,False
+C1259,Daniel Brown,Subiaco,WA,Retail,2023-09-04,True
+W205,Corner Pocket Espresso,Magill,SA,Wholesale,2023-09-06,False
+C1260,Mei Allen,Stirling,SA,Retail,2023-09-08,True
+C1261,Jack Ryan,Brighton,SA,Retail,2023-09-08,False
+C1262,Tom Chen,Kent Town,SA,Retail,2023-09-10,False
+C1263,William Singh,Burnside,SA,Retail,2023-09-12,False
+C1264,Ava Mitchell,Braddon,ACT,Retail,2023-09-14,False
+C1265,Ella Chen,Brighton,SA,Retail,2023-09-16,False
+C1266,Sam Singh,Norwood,SA,Retail,2023-09-17,False
+C1267,Aisha Nguyen,Unley,SA,Retail,2023-09-17,True
+C1268,Max Allen,Brunswick,VIC,Retail,2023-09-17,False
+C1269,Olivia Kaur,Stirling,SA,Retail,2023-09-19,False
+C1270,Ruby Patel,Prospect,SA,Retail,2023-09-21,False
+C1271,Amelia Smith,Prospect,SA,Retail,2023-09-22,False
+C1272,Aisha Allen,Semaphore,SA,Retail,2023-09-26,True
+C1273,Aisha Ryan,Glenelg,SA,Retail,2023-09-27,True
+C1274,Mia Scott,Subiaco,WA,Retail,2023-09-27,False
+C1275,Priya Mitchell,Kent Town,SA,Retail,2023-09-28,True
+C1276,Daniel Wright,Prospect,SA,Retail,2023-09-30,True
+C1277,Nina Nguyen,Brighton,SA,Retail,2023-10-02,True
+C1278,Daniel Taylor,Newtown,NSW,Retail,2023-10-03,True
+C1279,Matilda Kelly,New Farm,QLD,Retail,2023-10-03,True
+C1280,Sam Wright,Hobart,TAS,Retail,2023-10-04,True
+C1281,Harrison White,Kent Town,SA,Retail,2023-10-07,False
+C1282,Max Martin,Fitzroy,VIC,Retail,2023-10-10,False
+C1283,Chloe Thompson,Magill,SA,Retail,2023-10-11,False
+C1284,Ben Thompson,Glenelg,SA,Retail,2023-10-11,False
+C1285,Mia Young,Geelong,VIC,Retail,2023-10-12,True
+C1286,William Ryan,Glenelg,SA,Retail,2023-10-13,False
+C1287,Aisha Smith,Norwood,SA,Retail,2023-10-18,False
+C1288,Wei Mitchell,Brunswick,VIC,Retail,2023-10-18,False
+W206,Old Mill Café,Prospect,SA,Wholesale,2023-10-21,False
+C1289,Mia Smith,Braddon,ACT,Retail,2023-10-22,False
+C1290,Sophie Allen,Port Adelaide,SA,Retail,2023-10-24,False
+C1291,Amelia Patel,Subiaco,WA,Retail,2023-10-25,False
+C1292,William Wilson,Brighton,SA,Retail,2023-10-25,False
+C1293,Sam Clarke,Prospect,SA,Retail,2023-10-29,True
+C1294,James Allen,Prospect,SA,Retail,2023-10-29,False
+C1295,Max King,Unley,SA,Retail,2023-11-02,True
+C1296,Amelia King,Glenelg,SA,Retail,2023-11-03,True
+C1297,Henry Hall,Unley,SA,Retail,2023-11-08,False
+C1298,Leo Walker,Brunswick,VIC,Retail,2023-11-10,True
+C1299,Olivia Harris,Unley,SA,Retail,2023-11-14,False
+C1300,Isla Ryan,Hobart,TAS,Retail,2023-11-18,False
+C1301,Ethan Clarke,Port Adelaide,SA,Retail,2023-11-18,True
+C1302,Matilda Hall,Semaphore,SA,Retail,2023-11-18,False
+C1303,William Chen,Norwood,SA,Retail,2023-11-19,False
+C1304,James Wright,Magill,SA,Retail,2023-11-20,False
+C1305,Liam Singh,Parramatta,NSW,Retail,2023-11-23,True
+C1306,Wei Patel,Brunswick,VIC,Retail,2023-11-23,False
+C1307,Lucas Allen,Magill,SA,Retail,2023-11-23,False
+C1308,Mia Thompson,Mawson Lakes,SA,Retail,2023-11-27,True
+C1309,Priya Hall,Kent Town,SA,Retail,2023-11-28,True
+C1310,Ben Rossi,Glenelg,SA,Retail,2023-11-28,False
+C1311,Oliver Hall,Stirling,SA,Retail,2023-11-30,True
+C1312,Sophie Anderson,Glenelg,SA,Retail,2023-11-30,False
+C1313,Raj Taylor,Braddon,ACT,Retail,2023-12-01,False
+C1314,Ivy King,Fremantle,WA,Retail,2023-12-01,False
+C1315,Thomas Chen,Norwood,SA,Retail,2023-12-02,True
+C1316,Ethan Kaur,Brighton,SA,Retail,2023-12-02,True
+C1317,Amelia Smith,Norwood,SA,Retail,2023-12-04,False
+C1318,Isla Brown,Unley,SA,Retail,2023-12-08,False
+C1319,Mia Singh,Semaphore,SA,Retail,2023-12-08,False
+C1320,Liam Patel,Unley,SA,Retail,2023-12-11,True
+C1321,Amelia Lee,Glenelg,SA,Retail,2023-12-12,False
+C1322,Isla Walker,Port Adelaide,SA,Retail,2023-12-13,False
+C1323,Lucas Walker,Glenelg,SA,Retail,2023-12-13,True
+C1324,Charlotte Kaur,Darwin,NT,Retail,2023-12-14,True
+C1325,Charlotte Martin,Kent Town,SA,Retail,2023-12-16,False
+C1326,Lily Mitchell,Semaphore,SA,Retail,2023-12-16,False
+C1327,Priya Davies,Kent Town,SA,Retail,2023-12-18,False
+W207,Harbour Lights Café,Burnside,SA,Wholesale,2023-12-23,False
+C1328,Jack Wilson,Unley,SA,Retail,2023-12-24,False
+C1329,Mia Kelly,Stirling,SA,Retail,2023-12-25,False
+C1330,Raj Clarke,Brighton,SA,Retail,2023-12-28,False
+C1331,Aisha Papadopoulos,Norwood,SA,Retail,2024-01-01,False
+C1332,Lily Wilson,Parramatta,NSW,Retail,2024-01-01,False
+W208,Night Owl Bar,Prospect,SA,Wholesale,2024-01-02,False
+C1333,Max Davies,Glenelg,SA,Retail,2024-01-04,True
+C1334,Charlotte Allen,Port Adelaide,SA,Retail,2024-01-07,False
+C1335,Daniel Clarke,Unley,SA,Retail,2024-01-07,False
+C1336,Amelia Murphy,Mawson Lakes,SA,Retail,2024-01-09,True
+C1337,James Ryan,Darwin,NT,Retail,2024-01-09,False
+C1338,Aisha Nguyen,Burnside,SA,Retail,2024-01-11,False
+C1339,Harrison Singh,Mawson Lakes,SA,Retail,2024-01-14,True
+C1340,Ivy Wright,Burnside,SA,Retail,2024-01-14,True
+C1341,Thomas Mitchell,Kent Town,SA,Retail,2024-01-15,False
+C1342,Wei Patel,Stirling,SA,Retail,2024-01-17,True
+C1343,Thomas Harris,Magill,SA,Retail,2024-01-19,False
+C1344,Amelia White,Prospect,SA,Retail,2024-01-21,False
+C1345,Archie Kelly,Port Adelaide,SA,Retail,2024-01-22,False
+C1346,Ella Anderson,Stirling,SA,Retail,2024-01-23,False
+C1347,Sam Nguyen,Burnside,SA,Retail,2024-01-25,False
+C1348,Ella Hall,Unley,SA,Retail,2024-01-26,False
+C1349,Ella Davies,Fitzroy,VIC,Retail,2024-01-28,False
+C1350,Zoe Rossi,Darwin,NT,Retail,2024-01-29,False
+C1351,Noah Scott,Stirling,SA,Retail,2024-01-29,False
+C1352,Leo Davies,Prospect,SA,Retail,2024-01-30,False
+C1353,Raj Nguyen,Darwin,NT,Retail,2024-01-31,False
+C1354,Lucas Papadopoulos,Parramatta,NSW,Retail,2024-01-31,False
+C1355,Thomas Kelly,Hobart,TAS,Retail,2024-02-01,False
+C1356,Raj Kelly,Norwood,SA,Retail,2024-02-02,False
+C1357,Wei Harris,Glenelg,SA,Retail,2024-02-03,True
+W209,Quandong Café,Prospect,SA,Wholesale,2024-02-04,False
+C1358,Mia Chen,Newtown,NSW,Retail,2024-02-05,True
+C1359,Archie Allen,Port Adelaide,SA,Retail,2024-02-06,False
+C1360,Ella Allen,Stirling,SA,Retail,2024-02-07,False
+C1361,Ava Taylor,Stirling,SA,Retail,2024-02-07,False
+C1362,Ava Patel,Fremantle,WA,Retail,2024-02-07,False
+C1363,Harrison Smith,Prospect,SA,Retail,2024-02-10,True
+C1364,Charlotte Lee,Magill,SA,Retail,2024-02-10,False
+C1365,Chloe Allen,Fremantle,WA,Retail,2024-02-13,False
+C1366,Ivy Lee,Unley,SA,Retail,2024-02-14,False
+C1367,Liam Thompson,Geelong,VIC,Retail,2024-02-15,False
+C1368,James King,Port Adelaide,SA,Retail,2024-02-15,False
+C1369,Lily Nguyen,Mawson Lakes,SA,Retail,2024-02-17,False
+C1370,Ella Allen,Newtown,NSW,Retail,2024-02-17,False
+C1371,Archie White,Brighton,SA,Retail,2024-02-17,False
+C1372,Lily Mitchell,Norwood,SA,Retail,2024-02-18,False
+C1373,Ella Singh,Fitzroy,VIC,Retail,2024-02-18,False
+W210,The Long Table,Brighton,SA,Wholesale,2024-02-18,False
+C1374,Zoe Scott,Norwood,SA,Retail,2024-02-20,False
+C1375,Lily Martin,Prospect,SA,Retail,2024-02-21,False
+C1376,Wei Murphy,Glenelg,SA,Retail,2024-02-23,False
+C1377,Raj Walker,Fremantle,WA,Retail,2024-02-23,False
+C1378,Lucas Thompson,Glenelg,SA,Retail,2024-02-25,False
+C1379,Ben Murphy,Mawson Lakes,SA,Retail,2024-02-25,False
+C1380,Archie Thompson,Unley,SA,Retail,2024-02-27,False
+C1381,Ben Singh,Hobart,TAS,Retail,2024-02-28,True
+C1382,Noah Clarke,Magill,SA,Retail,2024-03-01,False
+C1383,Archie Anderson,Prospect,SA,Retail,2024-03-01,False
+C1384,Ben White,Norwood,SA,Retail,2024-03-02,True
+C1385,Tom Thompson,Glenelg,SA,Retail,2024-03-03,True
+C1386,Priya Hall,Norwood,SA,Retail,2024-03-03,False
+C1387,Isla Rossi,Brighton,SA,Retail,2024-03-03,False
+C1388,Priya King,Unley,SA,Retail,2024-03-03,False
+C1389,Ben Kelly,Brighton,SA,Retail,2024-03-04,False
+C1390,Chloe Martin,Fitzroy,VIC,Retail,2024-03-05,False
+C1391,Ava Taylor,Parramatta,NSW,Retail,2024-03-07,False
+C1392,Wei White,Port Adelaide,SA,Retail,2024-03-08,True
+C1393,Ethan Allen,Unley,SA,Retail,2024-03-09,False
+C1394,William Allen,Darwin,NT,Retail,2024-03-11,True
+W211,The Grind Room,Magill,SA,Wholesale,2024-03-11,False
+C1395,Mei Singh,Kent Town,SA,Retail,2024-03-15,True
+C1396,Ethan Smith,Glenelg,SA,Retail,2024-03-15,False
+C1397,Mei Lee,Stirling,SA,Retail,2024-03-15,False
+C1398,Ella Martin,Port Adelaide,SA,Retail,2024-03-17,False
+C1399,Hannah Wright,Fitzroy,VIC,Retail,2024-03-18,False
+C1400,Priya Rossi,Newtown,NSW,Retail,2024-03-19,False
+C1401,Thomas Lee,Parramatta,NSW,Retail,2024-03-20,False
+C1402,Wei Thompson,Darwin,NT,Retail,2024-03-20,False
+C1403,Wei Smith,Newtown,NSW,Retail,2024-03-21,False
+C1404,Mei Clarke,Unley,SA,Retail,2024-03-22,False
+C1405,Ruby Nguyen,Brunswick,VIC,Retail,2024-03-22,True
+C1406,Grace Chen,Magill,SA,Retail,2024-03-23,False
+C1407,Ben Smith,Mawson Lakes,SA,Retail,2024-03-24,False
+C1408,Priya Walker,Mawson Lakes,SA,Retail,2024-03-25,False
+C1409,Ava Taylor,Subiaco,WA,Retail,2024-03-30,False
+C1410,Leo Kaur,Newtown,NSW,Retail,2024-03-31,False
+C1411,Henry Hall,Norwood,SA,Retail,2024-04-02,True
+C1412,Oliver Scott,Stirling,SA,Retail,2024-04-04,False
+C1413,Henry Taylor,Geelong,VIC,Retail,2024-04-05,False
+C1414,Oliver White,Brighton,SA,Retail,2024-04-05,False
+C1415,Max Papadopoulos,Burnside,SA,Retail,2024-04-06,False
+C1416,Priya King,Kent Town,SA,Retail,2024-04-09,True
+C1417,Thomas Brown,Semaphore,SA,Retail,2024-04-09,False
+C1418,Isla Harris,Glenelg,SA,Retail,2024-04-13,False
+C1419,Mia Young,Port Adelaide,SA,Retail,2024-04-13,False
+C1420,William Brown,Prospect,SA,Retail,2024-04-14,False
+C1421,Thomas Chen,Magill,SA,Retail,2024-04-14,False
+C1422,Liam Rossi,Prospect,SA,Retail,2024-04-14,False
+C1423,Mia Young,Norwood,SA,Retail,2024-04-15,False
+C1424,Grace Harris,Semaphore,SA,Retail,2024-04-17,False
+C1425,Matilda Clarke,Brighton,SA,Retail,2024-04-17,True
+C1426,Raj Chen,Unley,SA,Retail,2024-04-19,False
+W212,Little Wren Café,Unley,SA,Wholesale,2024-04-19,False
+C1427,Raj Taylor,Brighton,SA,Retail,2024-04-20,False
+C1428,Jack Young,Parramatta,NSW,Retail,2024-04-20,False
+C1429,Sam White,Newtown,NSW,Retail,2024-04-22,False
+C1430,Thomas Kelly,Burnside,SA,Retail,2024-04-22,True
+C1431,Leo Wilson,Norwood,SA,Retail,2024-04-23,False
+C1432,Aisha Allen,Mawson Lakes,SA,Retail,2024-04-25,False
+C1433,Ivy King,Kent Town,SA,Retail,2024-04-26,False
+C1434,Daniel Ryan,Darwin,NT,Retail,2024-04-30,False
+C1435,Charlotte Anderson,Port Adelaide,SA,Retail,2024-04-30,True
+C1436,Matilda Allen,Port Adelaide,SA,Retail,2024-04-30,False
+C1437,Aisha Murphy,Brighton,SA,Retail,2024-05-02,False
+C1438,Henry Wright,Prospect,SA,Retail,2024-05-02,False
+C1439,Priya Clarke,Magill,SA,Retail,2024-05-04,True
+C1440,Aisha Lee,Stirling,SA,Retail,2024-05-04,False
+C1441,Ava Martin,Geelong,VIC,Retail,2024-05-05,False
+C1442,Aisha Wright,Brighton,SA,Retail,2024-05-06,False
+C1443,Lucas Nguyen,Norwood,SA,Retail,2024-05-09,True
+C1444,Harrison Chen,Hobart,TAS,Retail,2024-05-10,False
+C1445,Wei Murphy,Subiaco,WA,Retail,2024-05-10,False
+C1446,Mei Brown,Brunswick,VIC,Retail,2024-05-11,False
+C1447,Daniel Wilson,New Farm,QLD,Retail,2024-05-14,False
+C1448,Aisha Nguyen,Newtown,NSW,Retail,2024-05-14,False
+C1449,Oliver Hall,Geelong,VIC,Retail,2024-05-14,False
+C1450,James White,Magill,SA,Retail,2024-05-17,True
+C1451,Sam Mitchell,Geelong,VIC,Retail,2024-05-18,False
+C1452,James Taylor,Glenelg,SA,Retail,2024-05-18,True
+C1453,Noah Harris,Glenelg,SA,Retail,2024-05-22,True
+C1454,Wei Taylor,Mawson Lakes,SA,Retail,2024-05-25,True
+C1455,Charlotte Kaur,Burnside,SA,Retail,2024-05-26,False
+C1456,Mei Allen,Mawson Lakes,SA,Retail,2024-05-27,False
+C1457,Charlotte Taylor,Mawson Lakes,SA,Retail,2024-05-28,False
+C1458,Amelia King,Stirling,SA,Retail,2024-05-30,False
+C1459,Archie Young,Brighton,SA,Retail,2024-05-30,False
+C1460,William Chen,Semaphore,SA,Retail,2024-05-31,False
+C1461,Daniel Ryan,Magill,SA,Retail,2024-06-02,False
+C1462,Raj Harris,Port Adelaide,SA,Retail,2024-06-02,True
+C1463,Ava Brown,Kent Town,SA,Retail,2024-06-04,False
+C1464,Sam Thompson,Brighton,SA,Retail,2024-06-04,False
+C1465,Oliver Chen,Fremantle,WA,Retail,2024-06-06,False
+C1466,Ethan Chen,Burnside,SA,Retail,2024-06-07,False
+C1467,Noah Allen,Mawson Lakes,SA,Retail,2024-06-08,False
+C1468,Harrison Scott,Brighton,SA,Retail,2024-06-09,False
+C1469,Daniel Taylor,Unley,SA,Retail,2024-06-11,False
+C1470,Daniel Ryan,Hobart,TAS,Retail,2024-06-13,False
+C1471,Grace Anderson,Prospect,SA,Retail,2024-06-13,False
+W213,Two Magpies,Unley,SA,Wholesale,2024-06-18,False
+C1472,Hannah Papadopoulos,Stirling,SA,Retail,2024-06-23,True
+C1473,Chloe Kelly,Port Adelaide,SA,Retail,2024-06-24,False
+C1474,Ethan Taylor,Subiaco,WA,Retail,2024-06-24,False
+C1475,Nina Young,Semaphore,SA,Retail,2024-06-25,False
+C1476,Max Allen,Brighton,SA,Retail,2024-06-26,False
+C1477,Nina Kelly,Geelong,VIC,Retail,2024-06-26,False
+C1478,Archie Hall,Semaphore,SA,Retail,2024-06-28,False
+C1479,Jack Patel,Glenelg,SA,Retail,2024-06-29,False
+C1480,Archie Singh,Mawson Lakes,SA,Retail,2024-07-01,False
+C1481,Thomas King,Brighton,SA,Retail,2024-07-01,False
+C1482,Daniel Anderson,Glenelg,SA,Retail,2024-07-01,True
+C1483,Noah Martin,Port Adelaide,SA,Retail,2024-07-01,False
+C1484,Zoe Thompson,Glenelg,SA,Retail,2024-07-03,True
+C1485,Ella Murphy,Kent Town,SA,Retail,2024-07-05,False
+C1486,Raj Rossi,Braddon,ACT,Retail,2024-07-08,False
+C1487,Chloe Martin,Darwin,NT,Retail,2024-07-09,False
+C1488,Tom Taylor,Port Adelaide,SA,Retail,2024-07-09,True
+C1489,Mei Lee,Magill,SA,Retail,2024-07-10,False
+C1490,Noah Davies,Stirling,SA,Retail,2024-07-10,False
+C1491,Henry Kaur,Magill,SA,Retail,2024-07-12,True
+C1492,Lily Nguyen,Stirling,SA,Retail,2024-07-13,False
+C1493,Ava Rossi,Brighton,SA,Retail,2024-07-13,False
+W214,Sunday Supply,Norwood,SA,Wholesale,2024-07-13,False
+C1494,Mia Papadopoulos,Stirling,SA,Retail,2024-07-14,False
+C1495,Raj Murphy,Prospect,SA,Retail,2024-07-15,False
+C1496,Tom Rossi,Kent Town,SA,Retail,2024-07-19,False
+C1497,Zoe Smith,Newtown,NSW,Retail,2024-07-20,False
+C1498,Matilda Thompson,Fitzroy,VIC,Retail,2024-07-20,False
+C1499,Nina Martin,Newtown,NSW,Retail,2024-07-22,False
+C1500,Ben Walker,Mawson Lakes,SA,Retail,2024-07-22,False
+C1501,Wei White,Stirling,SA,Retail,2024-07-22,False
+C1502,Daniel Patel,Subiaco,WA,Retail,2024-07-23,False
+C1503,Sophie Patel,Burnside,SA,Retail,2024-07-23,False
+C1504,Jack Nguyen,Port Adelaide,SA,Retail,2024-07-25,False
+C1505,Harrison White,Burnside,SA,Retail,2024-07-27,False
+C1506,Oliver Scott,Subiaco,WA,Retail,2024-07-27,False
+C1507,Amelia Singh,Magill,SA,Retail,2024-07-28,False
+C1508,Grace Hall,Burnside,SA,Retail,2024-07-29,False
+C1509,Mia King,Darwin,NT,Retail,2024-07-31,True
+C1510,Mei Anderson,Mawson Lakes,SA,Retail,2024-08-01,False
+C1511,Thomas Wright,Magill,SA,Retail,2024-08-03,True
+C1512,Zoe White,Semaphore,SA,Retail,2024-08-03,False
+C1513,Ivy Taylor,Parramatta,NSW,Retail,2024-08-04,False
+C1514,Liam White,Port Adelaide,SA,Retail,2024-08-06,False
+C1515,Jack Taylor,Burnside,SA,Retail,2024-08-06,False
+C1516,Sam Davies,Stirling,SA,Retail,2024-08-06,True
+C1517,Tom Kaur,Kent Town,SA,Retail,2024-08-07,False
+C1518,Grace Anderson,Glenelg,SA,Retail,2024-08-08,True
+C1519,Lucas Taylor,Newtown,NSW,Retail,2024-08-09,True
+C1520,Chloe White,Unley,SA,Retail,2024-08-12,False
+C1521,Oliver Taylor,Braddon,ACT,Retail,2024-08-13,True
+C1522,Ben Allen,Kent Town,SA,Retail,2024-08-14,True
+C1523,Olivia Mitchell,Semaphore,SA,Retail,2024-08-15,True
+C1524,Nina Clarke,Magill,SA,Retail,2024-08-17,False
+C1525,Ben Martin,Hobart,TAS,Retail,2024-08-18,False
+C1526,Priya Young,Magill,SA,Retail,2024-08-20,False
+C1527,William Allen,Geelong,VIC,Retail,2024-08-21,False
+C1528,Sam Rossi,Prospect,SA,Retail,2024-08-21,False
+C1529,Zoe Harris,Burnside,SA,Retail,2024-08-21,False
+C1530,Tom Scott,Brighton,SA,Retail,2024-08-23,False
+C1531,Archie Rossi,Port Adelaide,SA,Retail,2024-08-26,True
+C1532,Zoe Martin,Mawson Lakes,SA,Retail,2024-08-26,False
+C1533,Lucas Thompson,Magill,SA,Retail,2024-08-27,False
+C1534,Olivia Clarke,Fitzroy,VIC,Retail,2024-08-27,False
+C1535,Chloe Singh,Kent Town,SA,Retail,2024-08-30,False
+C1536,Lily Ryan,Magill,SA,Retail,2024-09-01,False
+C1537,Noah Rossi,Mawson Lakes,SA,Retail,2024-09-02,False
+C1538,Oliver Smith,Subiaco,WA,Retail,2024-09-03,False
+C1539,Hannah Kelly,Magill,SA,Retail,2024-09-04,False
+C1540,Charlotte Martin,Burnside,SA,Retail,2024-09-04,False
+C1541,Oliver Rossi,Stirling,SA,Retail,2024-09-05,False
+C1542,Tom Smith,Mawson Lakes,SA,Retail,2024-09-06,False
+C1543,James Martin,Norwood,SA,Retail,2024-09-07,False
+C1544,Thomas Murphy,Brighton,SA,Retail,2024-09-08,False
+C1545,Thomas Murphy,Semaphore,SA,Retail,2024-09-08,True
+C1546,Chloe King,Glenelg,SA,Retail,2024-09-10,False
+C1547,Lily Mitchell,Burnside,SA,Retail,2024-09-10,False
+C1548,Grace Nguyen,Norwood,SA,Retail,2024-09-11,False
+C1549,Wei Harris,Glenelg,SA,Retail,2024-09-12,True
+C1550,Sophie Harris,Stirling,SA,Retail,2024-09-12,True
+C1551,Tom Wright,New Farm,QLD,Retail,2024-09-13,True
+C1552,Ben Patel,Darwin,NT,Retail,2024-09-14,False
+C1553,Priya Davies,Semaphore,SA,Retail,2024-09-14,True
+C1554,Wei Chen,Stirling,SA,Retail,2024-09-15,False
+C1555,Zoe King,Port Adelaide,SA,Retail,2024-09-16,False
+C1556,Henry Mitchell,Semaphore,SA,Retail,2024-09-17,True
+C1557,Isla Murphy,Unley,SA,Retail,2024-09-18,False
+C1558,Ruby Lee,Mawson Lakes,SA,Retail,2024-09-20,False
+C1559,Chloe White,Stirling,SA,Retail,2024-09-22,False
+C1560,Max White,Brighton,SA,Retail,2024-09-23,False
+C1561,Matilda Lee,Prospect,SA,Retail,2024-09-23,False
+C1562,Daniel Young,Parramatta,NSW,Retail,2024-09-23,True
+C1563,Jack Harris,Fremantle,WA,Retail,2024-09-24,False
+C1564,Sophie Brown,Prospect,SA,Retail,2024-09-25,False
+C1565,Lily Thompson,Semaphore,SA,Retail,2024-09-26,False
+C1566,Mei Kelly,Magill,SA,Retail,2024-09-26,False
+C1567,Sam Wilson,Magill,SA,Retail,2024-09-26,False
+C1568,Archie Singh,Prospect,SA,Retail,2024-09-27,False
+C1569,Henry White,Burnside,SA,Retail,2024-09-27,False
+C1570,Wei Allen,New Farm,QLD,Retail,2024-09-28,False
+C1571,Henry Clarke,Glenelg,SA,Retail,2024-09-28,False
+C1572,Sophie Murphy,Mawson Lakes,SA,Retail,2024-09-28,False
+C1573,Ben Davies,Stirling,SA,Retail,2024-09-29,False
+C1574,Sophie Chen,Burnside,SA,Retail,2024-09-30,False
+C1575,Ruby King,Unley,SA,Retail,2024-10-01,False
+C1576,Daniel Mitchell,Magill,SA,Retail,2024-10-01,False
+C1577,Wei Brown,Mawson Lakes,SA,Retail,2024-10-01,True
+C1578,Sam Walker,Mawson Lakes,SA,Retail,2024-10-02,False
+C1579,Olivia Chen,Semaphore,SA,Retail,2024-10-05,False
+C1580,Isla Rossi,Mawson Lakes,SA,Retail,2024-10-06,True
+C1581,Priya Hall,Geelong,VIC,Retail,2024-10-06,True
+C1582,Olivia Thompson,Port Adelaide,SA,Retail,2024-10-07,True
+C1583,Noah Smith,Norwood,SA,Retail,2024-10-08,False
+C1584,Chloe King,Darwin,NT,Retail,2024-10-08,False
+C1585,Mia White,Braddon,ACT,Retail,2024-10-08,False
+W215,Paper Plane Coffee,Mawson Lakes,SA,Wholesale,2024-10-08,False
+C1586,Chloe Papadopoulos,Mawson Lakes,SA,Retail,2024-10-10,False
+C1587,Sophie Davies,Hobart,TAS,Retail,2024-10-12,True
+C1588,Aisha Rossi,Norwood,SA,Retail,2024-10-12,False
+C1589,Mei White,Stirling,SA,Retail,2024-10-13,False
+C1590,Thomas Ryan,Fremantle,WA,Retail,2024-10-13,False
+C1591,Noah Kaur,Braddon,ACT,Retail,2024-10-13,False
+C1592,Nina Papadopoulos,Geelong,VIC,Retail,2024-10-14,False
+C1593,Tom Allen,Port Adelaide,SA,Retail,2024-10-14,False
+C1594,Raj Murphy,Darwin,NT,Retail,2024-10-15,False
+W216,Banksia Brew,Stirling,SA,Wholesale,2024-10-15,False
+C1595,Sam Papadopoulos,Unley,SA,Retail,2024-10-17,False
+C1596,Lily Taylor,Brunswick,VIC,Retail,2024-10-18,False
+C1597,Matilda Hall,Mawson Lakes,SA,Retail,2024-10-19,True
+C1598,Noah Harris,Newtown,NSW,Retail,2024-10-20,False
+C1599,Ava Kelly,Burnside,SA,Retail,2024-10-21,False
+C1600,Max Murphy,Burnside,SA,Retail,2024-10-22,False
+C1601,Ruby White,Norwood,SA,Retail,2024-10-23,True
+C1602,Liam White,Unley,SA,Retail,2024-10-23,False
+C1603,Zoe Patel,Magill,SA,Retail,2024-10-24,False
+C1604,Mia Papadopoulos,Port Adelaide,SA,Retail,2024-10-26,True
+C1605,Nina King,Geelong,VIC,Retail,2024-10-27,False
+C1606,Mei Wilson,Fitzroy,VIC,Retail,2024-10-27,False
+C1607,Max Harris,Norwood,SA,Retail,2024-10-28,False
+C1608,Jack King,Unley,SA,Retail,2024-10-30,True
+C1609,Hannah Taylor,Glenelg,SA,Retail,2024-10-30,False
+C1610,Mei Chen,Newtown,NSW,Retail,2024-10-30,False
+C1611,Charlotte Hall,Kent Town,SA,Retail,2024-10-30,False
+C1612,Ethan Clarke,Fitzroy,VIC,Retail,2024-10-31,False
+C1613,Wei Wilson,Norwood,SA,Retail,2024-10-31,False
+C1614,Wei Allen,Burnside,SA,Retail,2024-11-05,False
+C1615,Ava Thompson,Brighton,SA,Retail,2024-11-10,True
+C1616,Ivy Chen,Burnside,SA,Retail,2024-11-10,False
+C1617,Harrison Wright,Prospect,SA,Retail,2024-11-11,False
+C1618,Liam Davies,Port Adelaide,SA,Retail,2024-11-12,False
+C1619,Tom Ryan,New Farm,QLD,Retail,2024-11-14,False
+C1620,Priya Harris,New Farm,QLD,Retail,2024-11-15,False
+C1621,Priya Hall,Port Adelaide,SA,Retail,2024-11-16,False
+C1622,Wei Mitchell,Kent Town,SA,Retail,2024-11-16,False
+C1623,Lily Singh,New Farm,QLD,Retail,2024-11-16,True
+C1624,Grace Hall,Glenelg,SA,Retail,2024-11-16,False
+C1625,Lily Wilson,Kent Town,SA,Retail,2024-11-17,False
+C1626,Lucas Murphy,Brighton,SA,Retail,2024-11-18,False
+C1627,Chloe Lee,Glenelg,SA,Retail,2024-11-19,True
+C1628,Ava Brown,Semaphore,SA,Retail,2024-11-20,True
+C1629,Henry Wilson,Fremantle,WA,Retail,2024-11-20,False
+C1630,William Papadopoulos,Prospect,SA,Retail,2024-11-20,False
+C1631,Sam Taylor,Magill,SA,Retail,2024-11-21,False
+C1632,Oliver Papadopoulos,Kent Town,SA,Retail,2024-11-24,False
+C1633,Sophie Chen,Port Adelaide,SA,Retail,2024-11-24,False
+C1634,Ben Davies,Mawson Lakes,SA,Retail,2024-11-28,False
+C1635,Mia Lee,Prospect,SA,Retail,2024-11-30,False
+C1636,Archie Davies,Braddon,ACT,Retail,2024-12-01,False
+C1637,Amelia Walker,Glenelg,SA,Retail,2024-12-02,False
+C1638,Lily Ryan,Burnside,SA,Retail,2024-12-02,False
+C1639,Wei Patel,New Farm,QLD,Retail,2024-12-03,True
+C1640,Thomas Papadopoulos,Subiaco,WA,Retail,2024-12-04,False
+C1641,Ava Smith,Unley,SA,Retail,2024-12-04,False
+C1642,Tom Martin,Stirling,SA,Retail,2024-12-06,True
+C1643,Ivy Davies,Kent Town,SA,Retail,2024-12-07,False
+C1644,Aisha Young,Semaphore,SA,Retail,2024-12-08,False
+W217,Lantern Café,Prospect,SA,Wholesale,2024-12-10,False
+C1645,Nina Murphy,Magill,SA,Retail,2024-12-11,False
+C1646,Sophie Mitchell,Brunswick,VIC,Retail,2024-12-11,False
+C1647,Ethan White,Prospect,SA,Retail,2024-12-12,False
+C1648,Henry Wright,Port Adelaide,SA,Retail,2024-12-15,False
+C1649,Henry Scott,Semaphore,SA,Retail,2024-12-15,False
+C1650,Lily Wilson,Brunswick,VIC,Retail,2024-12-16,False
+C1651,Archie Clarke,Prospect,SA,Retail,2024-12-17,False
+C1652,Mei Nguyen,Mawson Lakes,SA,Retail,2024-12-17,True
+C1653,Harrison Scott,Semaphore,SA,Retail,2024-12-17,False
+C1654,Noah Anderson,Kent Town,SA,Retail,2024-12-19,True
+C1655,Jack Nguyen,Burnside,SA,Retail,2024-12-20,False
+C1656,Oliver Clarke,Subiaco,WA,Retail,2024-12-20,False
+C1657,Ella Harris,Kent Town,SA,Retail,2024-12-21,False
+C1658,Ben Wright,Darwin,NT,Retail,2024-12-21,False
+C1659,Matilda Lee,Fremantle,WA,Retail,2024-12-21,False
+C1660,Olivia Kaur,Brighton,SA,Retail,2024-12-22,False
+C1661,Ella Singh,Norwood,SA,Retail,2024-12-24,False
+C1662,Aisha Wilson,New Farm,QLD,Retail,2024-12-24,True
+C1663,Priya Nguyen,Geelong,VIC,Retail,2024-12-24,False
+C1664,Sam Walker,Magill,SA,Retail,2024-12-24,True
+C1665,Thomas Rossi,Parramatta,NSW,Retail,2024-12-25,False
+C1666,Ruby Lee,Norwood,SA,Retail,2024-12-25,True
+C1667,Noah Allen,Norwood,SA,Retail,2024-12-26,False
+C1668,Ruby Patel,Geelong,VIC,Retail,2024-12-26,False
+C1669,Daniel Lee,Stirling,SA,Retail,2024-12-27,False
+C1670,Oliver Singh,Burnside,SA,Retail,2024-12-29,True
+C1671,Zoe Smith,Port Adelaide,SA,Retail,2024-12-29,False
+W218,Red Gum Bakery,Norwood,SA,Wholesale,2024-12-30,False
+C1672,Grace Martin,Semaphore,SA,Retail,2025-01-01,True
+C1673,Thomas Chen,Norwood,SA,Retail,2025-01-03,True
+C1674,Mei Papadopoulos,Darwin,NT,Retail,2025-01-04,False
+C1675,Jack Murphy,Brighton,SA,Retail,2025-01-04,True
+C1676,Henry Rossi,Mawson Lakes,SA,Retail,2025-01-04,False
+C1677,Leo Lee,Semaphore,SA,Retail,2025-01-06,False
+C1678,Priya Young,Braddon,ACT,Retail,2025-01-07,False
+C1679,Nina Martin,Unley,SA,Retail,2025-01-08,False
+C1680,Sophie Hall,Port Adelaide,SA,Retail,2025-01-08,False
+C1681,Sophie Papadopoulos,Stirling,SA,Retail,2025-01-10,False
+C1682,Ben Kaur,Darwin,NT,Retail,2025-01-14,True
+C1683,Ruby Young,Subiaco,WA,Retail,2025-01-14,False
+C1684,Lucas Brown,Unley,SA,Retail,2025-01-14,False
+C1685,Lucas Wilson,Port Adelaide,SA,Retail,2025-01-16,False
+C1686,Aisha Rossi,Brunswick,VIC,Retail,2025-01-17,False
+C1687,William Nguyen,Mawson Lakes,SA,Retail,2025-01-21,False
+C1688,Ethan Anderson,Unley,SA,Retail,2025-01-22,False
+C1689,Wei Ryan,Port Adelaide,SA,Retail,2025-01-24,False
+C1690,Henry Papadopoulos,Magill,SA,Retail,2025-01-24,True
+C1691,Lily Clarke,Brighton,SA,Retail,2025-01-25,False
+C1692,Ben Smith,Fremantle,WA,Retail,2025-01-25,False
+C1693,Aisha Chen,Kent Town,SA,Retail,2025-01-27,False
+C1694,Thomas Wright,Fitzroy,VIC,Retail,2025-01-28,False
+C1695,Grace Ryan,Semaphore,SA,Retail,2025-01-29,False
+C1696,Mei Clarke,Prospect,SA,Retail,2025-01-30,False
+C1697,Noah White,Darwin,NT,Retail,2025-01-30,True
+C1698,Grace Chen,Prospect,SA,Retail,2025-01-30,False
+C1699,Ethan Martin,Brunswick,VIC,Retail,2025-01-31,False
+C1700,Max Nguyen,Brighton,SA,Retail,2025-01-31,False
+C1701,Oliver Harris,Burnside,SA,Retail,2025-02-02,False
+C1702,Ivy Lee,Brighton,SA,Retail,2025-02-02,True
+C1703,Hannah Nguyen,Unley,SA,Retail,2025-02-04,False
+C1704,Ivy Wilson,Brighton,SA,Retail,2025-02-06,False
+C1705,Nina Hall,Brunswick,VIC,Retail,2025-02-08,False
+C1706,James Lee,Brunswick,VIC,Retail,2025-02-08,False
+C1707,Grace Young,Unley,SA,Retail,2025-02-08,False
+C1708,Mei Kaur,Subiaco,WA,Retail,2025-02-09,True
+C1709,Ella Walker,Magill,SA,Retail,2025-02-11,False
+C1710,William Walker,Glenelg,SA,Retail,2025-02-12,False
+C1711,Grace Brown,New Farm,QLD,Retail,2025-02-13,False
+C1712,Grace Chen,Burnside,SA,Retail,2025-02-13,False
+C1713,Zoe Kaur,Burnside,SA,Retail,2025-02-15,False
+C1714,Henry Thompson,Brighton,SA,Retail,2025-02-16,False
+C1715,Lily Thompson,Magill,SA,Retail,2025-02-17,False
+C1716,James Kaur,Magill,SA,Retail,2025-02-17,True
+C1717,Priya Wilson,Prospect,SA,Retail,2025-02-18,False
+C1718,Jack Patel,New Farm,QLD,Retail,2025-02-18,True
+C1719,Henry Chen,Port Adelaide,SA,Retail,2025-02-18,True
+C1720,William Hall,Magill,SA,Retail,2025-02-20,False
+C1721,Ben Papadopoulos,Brighton,SA,Retail,2025-02-21,False
+C1722,Wei Harris,Kent Town,SA,Retail,2025-02-22,False
+C1723,Harrison King,Port Adelaide,SA,Retail,2025-02-22,False
+C1724,Isla Lee,Kent Town,SA,Retail,2025-02-23,False
+C1725,Liam Kelly,Semaphore,SA,Retail,2025-02-23,True
+C1726,Olivia Brown,Glenelg,SA,Retail,2025-02-24,False
+C1727,Ava Singh,Fremantle,WA,Retail,2025-02-25,True
+C1728,Ella Papadopoulos,New Farm,QLD,Retail,2025-02-26,False
+C1729,Ava Harris,Kent Town,SA,Retail,2025-02-28,False
+C1730,Nina Chen,Magill,SA,Retail,2025-02-28,False
+C1731,Raj Nguyen,Norwood,SA,Retail,2025-02-28,False
+C1732,Matilda Papadopoulos,Magill,SA,Retail,2025-03-01,False
+C1733,James Kaur,Parramatta,NSW,Retail,2025-03-02,True
+C1734,Ethan Allen,Magill,SA,Retail,2025-03-03,False
+C1735,Daniel Ryan,Glenelg,SA,Retail,2025-03-04,True
+C1736,Olivia Hall,Stirling,SA,Retail,2025-03-05,True
+C1737,Chloe Smith,Kent Town,SA,Retail,2025-03-06,False
+C1738,Henry Chen,Prospect,SA,Retail,2025-03-07,False
+C1739,Isla Singh,Semaphore,SA,Retail,2025-03-08,False
+C1740,Amelia Wright,Geelong,VIC,Retail,2025-03-08,False
+C1741,Sam Hall,Hobart,TAS,Retail,2025-03-09,False
+C1742,Harrison Taylor,New Farm,QLD,Retail,2025-03-09,True
+C1743,Ben Kaur,Hobart,TAS,Retail,2025-03-09,False
+C1744,Archie Kaur,Semaphore,SA,Retail,2025-03-09,False
+C1745,Ben Young,Glenelg,SA,Retail,2025-03-12,False
+C1746,Oliver Martin,Stirling,SA,Retail,2025-03-13,False
+C1747,Hannah King,Semaphore,SA,Retail,2025-03-15,True
+C1748,Tom Nguyen,Parramatta,NSW,Retail,2025-03-15,True
+C1749,Raj Taylor,Semaphore,SA,Retail,2025-03-16,True
+C1750,Zoe Scott,Prospect,SA,Retail,2025-03-16,True
+C1751,Noah Walker,Semaphore,SA,Retail,2025-03-18,True
+C1752,Mia Papadopoulos,Semaphore,SA,Retail,2025-03-18,True
+C1753,Max Mitchell,Stirling,SA,Retail,2025-03-18,False
+C1754,Archie Kelly,Glenelg,SA,Retail,2025-03-19,True
+C1755,Tom Scott,Newtown,NSW,Retail,2025-03-19,False
+C1756,Max Patel,Braddon,ACT,Retail,2025-03-21,False
+C1757,Grace Martin,Brighton,SA,Retail,2025-03-23,False
+C1758,Raj Brown,Newtown,NSW,Retail,2025-03-23,False
+C1759,Isla Singh,Port Adelaide,SA,Retail,2025-03-26,False
+C1760,Oliver Scott,Norwood,SA,Retail,2025-03-27,False
+C1761,Harrison Scott,Port Adelaide,SA,Retail,2025-03-29,False
+C1762,Sam Chen,Unley,SA,Retail,2025-03-30,False
+C1763,Raj Ryan,Burnside,SA,Retail,2025-03-30,False
+C1764,Raj Clarke,Mawson Lakes,SA,Retail,2025-04-01,False
+C1765,Mia Hall,Brunswick,VIC,Retail,2025-04-02,True
+C1766,Isla Scott,Braddon,ACT,Retail,2025-04-02,False
+C1767,Ivy Smith,Hobart,TAS,Retail,2025-04-02,False
+C1768,Ethan Anderson,Prospect,SA,Retail,2025-04-04,False
+C1769,Ivy Davies,Port Adelaide,SA,Retail,2025-04-06,False
+C1770,Ivy Wilson,Fremantle,WA,Retail,2025-04-06,False
+C1771,Raj Murphy,Darwin,NT,Retail,2025-04-07,True
+C1772,Priya Taylor,Hobart,TAS,Retail,2025-04-08,False
+W219,Coast Road Kiosk,Glenelg,SA,Wholesale,2025-04-08,False
+C1773,Matilda Thompson,Unley,SA,Retail,2025-04-09,False
+C1774,Chloe Nguyen,Burnside,SA,Retail,2025-04-11,False
+C1775,Jack Davies,New Farm,QLD,Retail,2025-04-11,False
+W220,Fig & Sparrow,Norwood,SA,Wholesale,2025-04-11,False
+C1776,Lucas Brown,Magill,SA,Retail,2025-04-12,False
+C1777,Charlotte Allen,Kent Town,SA,Retail,2025-04-12,False
+C1778,Noah Singh,Newtown,NSW,Retail,2025-04-12,False
+C1779,Tom Walker,Brighton,SA,Retail,2025-04-13,False
+C1780,Lily Young,Semaphore,SA,Retail,2025-04-13,False
+C1781,Ruby White,Subiaco,WA,Retail,2025-04-14,False
+C1782,Lucas Thompson,Magill,SA,Retail,2025-04-18,False
+C1783,Lucas Martin,Braddon,ACT,Retail,2025-04-20,False
+C1784,Liam Papadopoulos,Kent Town,SA,Retail,2025-04-24,False
+C1785,Leo Davies,New Farm,QLD,Retail,2025-04-25,False
+C1786,Wei Murphy,Stirling,SA,Retail,2025-04-26,True
+C1787,Aisha Ryan,Norwood,SA,Retail,2025-04-26,True
+C1788,Matilda Thompson,Brighton,SA,Retail,2025-04-27,False
+C1789,Daniel Papadopoulos,Fremantle,WA,Retail,2025-04-27,False
+C1790,James White,Port Adelaide,SA,Retail,2025-04-28,False
+C1791,Aisha Walker,Port Adelaide,SA,Retail,2025-05-01,False
+C1792,Ava Brown,Port Adelaide,SA,Retail,2025-05-02,False
+C1793,Chloe Anderson,New Farm,QLD,Retail,2025-05-02,False
+C1794,Liam Allen,New Farm,QLD,Retail,2025-05-03,False
+C1795,Noah Walker,Norwood,SA,Retail,2025-05-04,True
+C1796,Tom Patel,Stirling,SA,Retail,2025-05-04,True
+C1797,Ella Murphy,Norwood,SA,Retail,2025-05-06,False
+C1798,Mei Walker,Darwin,NT,Retail,2025-05-06,True
+C1799,Lily Murphy,Port Adelaide,SA,Retail,2025-05-06,False
+C1800,Zoe Martin,Darwin,NT,Retail,2025-05-08,False
+C1801,James Scott,Fremantle,WA,Retail,2025-05-08,False
+C1802,Charlotte Anderson,Semaphore,SA,Retail,2025-05-09,False
+C1803,Mia Allen,New Farm,QLD,Retail,2025-05-10,True
+C1804,James Ryan,Prospect,SA,Retail,2025-05-13,True
+C1805,William Nguyen,Burnside,SA,Retail,2025-05-15,True
+C1806,Liam Davies,Mawson Lakes,SA,Retail,2025-05-17,False
+C1807,Lily Wilson,Kent Town,SA,Retail,2025-05-18,False
+C1808,Harrison Young,Fitzroy,VIC,Retail,2025-05-20,False
+C1809,Liam Murphy,Kent Town,SA,Retail,2025-05-21,True
+C1810,Sophie Chen,Kent Town,SA,Retail,2025-05-21,False
+C1811,Priya Patel,Fitzroy,VIC,Retail,2025-05-21,False
+C1812,Oliver Papadopoulos,Braddon,ACT,Retail,2025-05-22,False
+C1813,Amelia Murphy,Fitzroy,VIC,Retail,2025-05-23,False
+C1814,Lucas Kelly,Burnside,SA,Retail,2025-05-23,True
+C1815,Olivia Murphy,Brighton,SA,Retail,2025-05-24,True
+C1816,Aisha Wright,Port Adelaide,SA,Retail,2025-05-25,False
+C1817,Ella Smith,Port Adelaide,SA,Retail,2025-05-30,False
+C1818,Liam Murphy,Brighton,SA,Retail,2025-06-03,False
+C1819,Noah Singh,Geelong,VIC,Retail,2025-06-03,False
+C1820,Charlotte Wright,Subiaco,WA,Retail,2025-06-06,False
+C1821,Olivia Wright,Prospect,SA,Retail,2025-06-06,False
+C1822,Nina Papadopoulos,Fremantle,WA,Retail,2025-06-07,False
+C1823,Henry Thompson,Stirling,SA,Retail,2025-06-08,True
+C1824,Olivia Nguyen,Brunswick,VIC,Retail,2025-06-11,False
+C1825,Charlotte Nguyen,Braddon,ACT,Retail,2025-06-11,False
+C1826,Archie Allen,Mawson Lakes,SA,Retail,2025-06-12,False
+C1827,Archie Kelly,Magill,SA,Retail,2025-06-12,False
+C1828,Mei Anderson,Mawson Lakes,SA,Retail,2025-06-13,True
+C1829,Jack Smith,Semaphore,SA,Retail,2025-06-14,False
+C1830,Mia King,Fremantle,WA,Retail,2025-06-14,False
+C1831,Ivy Clarke,Norwood,SA,Retail,2025-06-15,False
+C1832,Priya Young,Burnside,SA,Retail,2025-06-17,False
+C1833,Ella Brown,Norwood,SA,Retail,2025-06-17,False
+C1834,Grace Young,Unley,SA,Retail,2025-06-17,False
+C1835,Ruby Ryan,Brunswick,VIC,Retail,2025-06-19,False
+C1836,Olivia Harris,Kent Town,SA,Retail,2025-06-19,False
+C1837,Mia Ryan,Magill,SA,Retail,2025-06-19,False
+C1838,Ava Thompson,Magill,SA,Retail,2025-06-20,False
+C1839,Sam Singh,Brighton,SA,Retail,2025-06-22,False
+C1840,James King,Unley,SA,Retail,2025-06-23,True
+C1841,Sophie Mitchell,Norwood,SA,Retail,2025-06-23,True
+C1842,Isla King,Burnside,SA,Retail,2025-06-24,False
+C1843,Raj Singh,Hobart,TAS,Retail,2025-06-26,False
+C1844,Wei Anderson,Brunswick,VIC,Retail,2025-06-27,False
+C1845,Daniel Wilson,Brighton,SA,Retail,2025-07-01,True
+C1846,Thomas Kelly,Brighton,SA,Retail,2025-07-02,False
+C1847,Priya Clarke,Semaphore,SA,Retail,2025-07-02,False
+C1848,Matilda Mitchell,Semaphore,SA,Retail,2025-07-03,True
+C1849,Ava Wilson,Glenelg,SA,Retail,2025-07-05,True
+C1850,Jack Allen,New Farm,QLD,Retail,2025-07-05,False
+C1851,Harrison Allen,Glenelg,SA,Retail,2025-07-07,False
+C1852,Liam King,Magill,SA,Retail,2025-07-07,False
+C1853,Raj Allen,Port Adelaide,SA,Retail,2025-07-08,False
+C1854,Raj Rossi,Semaphore,SA,Retail,2025-07-08,False
+C1855,Leo Singh,Prospect,SA,Retail,2025-07-09,False
+C1856,Wei Martin,Semaphore,SA,Retail,2025-07-10,False
+C1857,Liam Hall,Kent Town,SA,Retail,2025-07-10,False
+C1858,Hannah Patel,Kent Town,SA,Retail,2025-07-10,True
+C1859,Harrison Clarke,Semaphore,SA,Retail,2025-07-10,False
+C1860,Charlotte Wilson,Glenelg,SA,Retail,2025-07-10,True
+C1861,Sophie Papadopoulos,Unley,SA,Retail,2025-07-12,False
+C1862,Chloe Nguyen,Stirling,SA,Retail,2025-07-12,False
+C1863,Leo Taylor,Prospect,SA,Retail,2025-07-12,False
+C1864,Oliver Rossi,Mawson Lakes,SA,Retail,2025-07-13,False
+C1865,Ruby Wright,Parramatta,NSW,Retail,2025-07-15,True
+C1866,Ivy Allen,Parramatta,NSW,Retail,2025-07-17,False
+C1867,Ethan King,Parramatta,NSW,Retail,2025-07-18,False
+C1868,Liam Nguyen,Darwin,NT,Retail,2025-07-18,False
+C1869,Aisha Allen,Kent Town,SA,Retail,2025-07-20,False
+C1870,Olivia King,Darwin,NT,Retail,2025-07-20,False
+C1871,Matilda White,Prospect,SA,Retail,2025-07-21,False
+C1872,Sophie Allen,Burnside,SA,Retail,2025-07-23,True
+C1873,Hannah Ryan,Semaphore,SA,Retail,2025-07-24,False
+C1874,Aisha Chen,Newtown,NSW,Retail,2025-07-25,False
+C1875,Charlotte Lee,Semaphore,SA,Retail,2025-07-25,False
+C1876,Lily Patel,Mawson Lakes,SA,Retail,2025-07-27,True
+C1877,Wei Taylor,Magill,SA,Retail,2025-07-29,False
+C1878,Matilda Singh,Burnside,SA,Retail,2025-07-29,False
+C1879,Grace Papadopoulos,Magill,SA,Retail,2025-07-30,True
+C1880,Lucas Wright,Port Adelaide,SA,Retail,2025-07-30,False
+C1881,Aisha Smith,Port Adelaide,SA,Retail,2025-07-30,True
+C1882,Raj Papadopoulos,Unley,SA,Retail,2025-07-31,False
+C1883,Leo Smith,Braddon,ACT,Retail,2025-07-31,False
+C1884,Priya Singh,Unley,SA,Retail,2025-07-31,True
+C1885,Sam Hall,Port Adelaide,SA,Retail,2025-08-02,True
+C1886,Archie King,Port Adelaide,SA,Retail,2025-08-02,True
+C1887,Grace Wright,Brighton,SA,Retail,2025-08-03,True
+C1888,Jack Scott,Kent Town,SA,Retail,2025-08-05,False
+C1889,Raj Young,Brighton,SA,Retail,2025-08-05,False
+C1890,James Nguyen,Magill,SA,Retail,2025-08-05,True
+C1891,James Kelly,Prospect,SA,Retail,2025-08-05,False
+C1892,Tom Taylor,Mawson Lakes,SA,Retail,2025-08-07,True
+C1893,Noah Hall,Mawson Lakes,SA,Retail,2025-08-08,False
+C1894,Jack Hall,Stirling,SA,Retail,2025-08-08,False
+C1895,Daniel Mitchell,Newtown,NSW,Retail,2025-08-09,False
+C1896,Oliver Murphy,Fitzroy,VIC,Retail,2025-08-09,False
+C1897,Sam Hall,Brunswick,VIC,Retail,2025-08-09,False
+C1898,Tom Patel,Burnside,SA,Retail,2025-08-12,False
+C1899,Hannah Anderson,Geelong,VIC,Retail,2025-08-12,False
+C1900,Thomas Martin,Parramatta,NSW,Retail,2025-08-13,False
+C1901,Ethan Scott,Hobart,TAS,Retail,2025-08-14,True
+C1902,Liam Young,Prospect,SA,Retail,2025-08-16,False
+C1903,Sam White,Magill,SA,Retail,2025-08-16,False
+C1904,Ethan Clarke,Brighton,SA,Retail,2025-08-16,False
+C1905,Leo White,Kent Town,SA,Retail,2025-08-17,False
+C1906,Nina Young,Magill,SA,Retail,2025-08-17,False
+C1907,Tom Allen,Semaphore,SA,Retail,2025-08-18,True
+C1908,Ben Mitchell,Glenelg,SA,Retail,2025-08-19,False
+C1909,William Lee,Magill,SA,Retail,2025-08-20,False
+C1910,Daniel Nguyen,Semaphore,SA,Retail,2025-08-20,False
+C1911,Zoe Patel,Fitzroy,VIC,Retail,2025-08-21,False
+C1912,Priya Young,Brighton,SA,Retail,2025-08-21,False
+C1913,Tom Smith,Kent Town,SA,Retail,2025-08-23,True
+C1914,Chloe Scott,Glenelg,SA,Retail,2025-08-23,False
+C1915,Ethan Young,Fremantle,WA,Retail,2025-08-24,False
+C1916,Hannah Mitchell,Fitzroy,VIC,Retail,2025-08-24,False
+C1917,Henry White,Semaphore,SA,Retail,2025-08-24,True
+C1918,Ruby Davies,Semaphore,SA,Retail,2025-08-25,False
+C1919,Priya Kaur,Stirling,SA,Retail,2025-08-26,True
+C1920,Hannah Papadopoulos,Newtown,NSW,Retail,2025-08-27,False
+C1921,Charlotte Brown,Magill,SA,Retail,2025-08-27,False
+C1922,Grace Papadopoulos,Semaphore,SA,Retail,2025-08-29,False
+C1923,Tom Hall,Unley,SA,Retail,2025-08-30,False
+C1924,Max Wilson,Norwood,SA,Retail,2025-08-31,True
+C1925,Archie Nguyen,Norwood,SA,Retail,2025-09-01,True
+C1926,Max Singh,Burnside,SA,Retail,2025-09-01,False
+C1927,Harrison Murphy,Newtown,NSW,Retail,2025-09-02,False
+C1928,Grace Thompson,Brunswick,VIC,Retail,2025-09-03,True
+C1929,Aisha Anderson,Port Adelaide,SA,Retail,2025-09-03,False
+C1930,Harrison Rossi,Norwood,SA,Retail,2025-09-04,False
+C1931,Mei Patel,Magill,SA,Retail,2025-09-05,False
+C1932,Noah Hall,Glenelg,SA,Retail,2025-09-06,False
+C1933,Oliver Ryan,Fremantle,WA,Retail,2025-09-07,False
+C1934,Amelia White,Glenelg,SA,Retail,2025-09-08,True
+C1935,Leo Thompson,Parramatta,NSW,Retail,2025-09-08,False
+C1936,Liam Rossi,Hobart,TAS,Retail,2025-09-09,False
+C1937,Nina Allen,Burnside,SA,Retail,2025-09-09,False
+C1938,Jack Brown,Kent Town,SA,Retail,2025-09-10,False
+C1939,Chloe Ryan,Brighton,SA,Retail,2025-09-10,False
+C1940,Liam Murphy,Kent Town,SA,Retail,2025-09-10,False
+C1941,Henry Nguyen,Glenelg,SA,Retail,2025-09-10,False
+C1942,Matilda Martin,Prospect,SA,Retail,2025-09-11,False
+C1943,Matilda Young,Brunswick,VIC,Retail,2025-09-14,False
+C1944,Matilda Patel,Semaphore,SA,Retail,2025-09-16,True
+C1945,Ivy Young,Brunswick,VIC,Retail,2025-09-16,False
+C1946,Sam Mitchell,Brunswick,VIC,Retail,2025-09-16,False
+C1947,Oliver Taylor,Prospect,SA,Retail,2025-09-18,False
+C1948,Lily Harris,Glenelg,SA,Retail,2025-09-18,True
+C1949,Ruby Allen,Burnside,SA,Retail,2025-09-19,False
+C1950,Ethan Mitchell,Burnside,SA,Retail,2025-09-20,False
+C1951,Raj Chen,Port Adelaide,SA,Retail,2025-09-21,False
+C1952,William Davies,Kent Town,SA,Retail,2025-09-21,False
+C1953,Liam Brown,New Farm,QLD,Retail,2025-09-21,False
+C1954,Ella Murphy,Prospect,SA,Retail,2025-09-22,False
+C1955,William Walker,Darwin,NT,Retail,2025-09-23,True
+C1956,Aisha Kelly,Norwood,SA,Retail,2025-09-24,False
+C1957,Hannah Taylor,Brighton,SA,Retail,2025-09-26,False
+C1958,Ethan Allen,Glenelg,SA,Retail,2025-09-27,False
+C1959,Ethan Scott,Unley,SA,Retail,2025-09-27,False
+C1960,Jack White,Kent Town,SA,Retail,2025-09-28,True
+C1961,Zoe Taylor,Brighton,SA,Retail,2025-09-29,False
+C1962,Ruby Ryan,Glenelg,SA,Retail,2025-09-29,False
+C1963,Hannah Harris,Port Adelaide,SA,Retail,2025-10-02,False
+C1964,Aisha Wilson,Parramatta,NSW,Retail,2025-10-02,False
+C1965,James Wilson,Subiaco,WA,Retail,2025-10-03,False
+C1966,Tom Smith,Brighton,SA,Retail,2025-10-03,False
+C1967,Amelia Allen,Parramatta,NSW,Retail,2025-10-03,False
+C1968,Liam Wilson,Burnside,SA,Retail,2025-10-04,False
+C1969,Jack Allen,Unley,SA,Retail,2025-10-05,False
+C1970,Hannah Murphy,Kent Town,SA,Retail,2025-10-05,False
+C1971,Hannah Lee,Stirling,SA,Retail,2025-10-07,False
+C1972,Leo Brown,Kent Town,SA,Retail,2025-10-07,False
+C1973,Chloe Brown,Unley,SA,Retail,2025-10-08,False
+C1974,Ivy Chen,Kent Town,SA,Retail,2025-10-09,True
+C1975,Liam Taylor,Fitzroy,VIC,Retail,2025-10-09,True
+C1976,Noah Clarke,Kent Town,SA,Retail,2025-10-09,False
+C1977,Wei Young,Kent Town,SA,Retail,2025-10-09,False
+C1978,Oliver Scott,Unley,SA,Retail,2025-10-10,False
+C1979,Jack Taylor,Glenelg,SA,Retail,2025-10-10,False
+C1980,Wei Chen,Stirling,SA,Retail,2025-10-11,False
+C1981,Oliver Kelly,Fremantle,WA,Retail,2025-10-11,True
+C1982,Sophie Clarke,Hobart,TAS,Retail,2025-10-13,False
+C1983,Amelia Young,Prospect,SA,Retail,2025-10-15,False
+C1984,Max Singh,Darwin,NT,Retail,2025-10-17,False
+C1985,James Martin,Brunswick,VIC,Retail,2025-10-19,False
+C1986,Harrison Hall,Geelong,VIC,Retail,2025-10-19,True
+C1987,Amelia Thompson,Mawson Lakes,SA,Retail,2025-10-19,False
+C1988,Hannah Singh,Geelong,VIC,Retail,2025-10-20,False
+C1989,Charlotte Clarke,Port Adelaide,SA,Retail,2025-10-20,False
+C1990,Sophie Chen,Magill,SA,Retail,2025-10-22,False
+C1991,Mei Martin,Fremantle,WA,Retail,2025-10-23,False
+C1992,Wei Thompson,Unley,SA,Retail,2025-10-23,False
+C1993,Jack Davies,Prospect,SA,Retail,2025-10-25,False
+C1994,William Hall,Burnside,SA,Retail,2025-10-25,False
+C1995,Ethan Nguyen,Stirling,SA,Retail,2025-10-26,True
+C1996,Ivy King,Norwood,SA,Retail,2025-10-29,False
+C1997,James Ryan,Prospect,SA,Retail,2025-10-29,False
+C1998,Archie King,Magill,SA,Retail,2025-10-29,False
+C1999,Mia Mitchell,Mawson Lakes,SA,Retail,2025-10-30,False
+C2000,Tom Rossi,Glenelg,SA,Retail,2025-10-30,True
+C2001,Priya Wright,Semaphore,SA,Retail,2025-10-30,False
+C2002,Lucas Smith,Port Adelaide,SA,Retail,2025-10-31,False
+C2003,Thomas Nguyen,Glenelg,SA,Retail,2025-11-02,True
+C2004,Hannah Patel,Unley,SA,Retail,2025-11-03,False
+C2005,Henry Chen,Unley,SA,Retail,2025-11-03,False
+C2006,Henry Walker,Parramatta,NSW,Retail,2025-11-03,False
+C2007,Aisha Ryan,Fitzroy,VIC,Retail,2025-11-03,True
+C2008,Nina Clarke,Prospect,SA,Retail,2025-11-04,True
+C2009,Tom Hall,Kent Town,SA,Retail,2025-11-04,False
+C2010,Isla Brown,Burnside,SA,Retail,2025-11-06,False
+C2011,Matilda Walker,Glenelg,SA,Retail,2025-11-06,False
+C2012,Ella Allen,Stirling,SA,Retail,2025-11-07,False
+C2013,Charlotte Hall,Geelong,VIC,Retail,2025-11-07,False
+C2014,Leo Ryan,Brighton,SA,Retail,2025-11-08,False
+C2015,Ivy Lee,Burnside,SA,Retail,2025-11-11,False
+C2016,Priya Allen,Parramatta,NSW,Retail,2025-11-12,False
+C2017,Zoe Harris,Semaphore,SA,Retail,2025-11-13,False
+C2018,Nina Allen,Prospect,SA,Retail,2025-11-13,False
+C2019,Hannah Lee,Fitzroy,VIC,Retail,2025-11-13,False
+C2020,Archie Young,Newtown,NSW,Retail,2025-11-13,False
+C2021,Chloe Davies,Burnside,SA,Retail,2025-11-14,False
+C2022,Grace Patel,Stirling,SA,Retail,2025-11-14,False
+C2023,William White,Brunswick,VIC,Retail,2025-11-15,False
+C2024,Max Smith,New Farm,QLD,Retail,2025-11-16,False
+C2025,Charlotte Murphy,Stirling,SA,Retail,2025-11-16,True
+C2026,Leo Mitchell,Mawson Lakes,SA,Retail,2025-11-18,False
+C2027,Sophie Murphy,Stirling,SA,Retail,2025-11-18,False
+C2028,William Scott,Stirling,SA,Retail,2025-11-19,True
+C2029,Matilda Davies,Semaphore,SA,Retail,2025-11-19,True
+C2030,Jack Allen,Mawson Lakes,SA,Retail,2025-11-20,False
+C2031,Mia Scott,Prospect,SA,Retail,2025-11-20,True
+C2032,Mei Wilson,Newtown,NSW,Retail,2025-11-21,False
+C2033,Henry Young,Mawson Lakes,SA,Retail,2025-11-22,False
+C2034,Max Davies,Brighton,SA,Retail,2025-11-22,False
+C2035,Archie Chen,Stirling,SA,Retail,2025-11-23,False
+C2036,Lucas Patel,Brighton,SA,Retail,2025-11-24,False
+C2037,Priya Brown,Prospect,SA,Retail,2025-11-24,False
+C2038,Lucas Hall,Kent Town,SA,Retail,2025-11-24,True
+C2039,Sam Nguyen,Burnside,SA,Retail,2025-11-25,True
+C2040,Ella Kelly,Stirling,SA,Retail,2025-11-25,False
+C2041,Lucas Clarke,Parramatta,NSW,Retail,2025-11-26,False
+C2042,Raj Brown,Semaphore,SA,Retail,2025-11-28,True
+C2043,Hannah Allen,Kent Town,SA,Retail,2025-11-29,False
+C2044,Leo Smith,Subiaco,WA,Retail,2025-11-29,False
+C2045,Lily Smith,Norwood,SA,Retail,2025-11-30,False
+C2046,Noah Walker,Stirling,SA,Retail,2025-12-01,True
+C2047,Zoe Chen,Brighton,SA,Retail,2025-12-01,False
+C2048,Amelia Clarke,Subiaco,WA,Retail,2025-12-01,False
+C2049,Archie Young,Burnside,SA,Retail,2025-12-02,True
+C2050,Nina Singh,Burnside,SA,Retail,2025-12-02,False
+C2051,Zoe Nguyen,Glenelg,SA,Retail,2025-12-03,True
+C2052,Aisha Davies,Unley,SA,Retail,2025-12-05,False
+C2053,Henry Mitchell,Brighton,SA,Retail,2025-12-05,False
+C2054,Ben Allen,Brighton,SA,Retail,2025-12-05,False
+C2055,Grace Kaur,Mawson Lakes,SA,Retail,2025-12-06,False
+C2056,Priya Nguyen,Glenelg,SA,Retail,2025-12-06,True
+C2057,Ella Clarke,Hobart,TAS,Retail,2025-12-07,False
+C2058,Sophie Davies,Fremantle,WA,Retail,2025-12-09,False
+C2059,Charlotte Davies,Hobart,TAS,Retail,2025-12-09,False
+C2060,Aisha Mitchell,Norwood,SA,Retail,2025-12-09,False
+C2061,Tom Thompson,Burnside,SA,Retail,2025-12-10,False
+C2062,Aisha King,Unley,SA,Retail,2025-12-12,False
+C2063,Matilda Clarke,Braddon,ACT,Retail,2025-12-12,False
+C2064,Chloe Singh,Brighton,SA,Retail,2025-12-12,True
+C2065,Liam Kelly,Unley,SA,Retail,2025-12-13,False
+C2066,Tom White,Fremantle,WA,Retail,2025-12-13,False
+C2067,Isla Hall,Unley,SA,Retail,2025-12-14,False
+C2068,William Scott,Unley,SA,Retail,2025-12-16,True
+C2069,Amelia Rossi,Prospect,SA,Retail,2025-12-17,False
+C2070,Olivia Harris,Norwood,SA,Retail,2025-12-17,False
+C2071,Matilda Kaur,Unley,SA,Retail,2025-12-18,False
+C2072,Lucas Scott,Mawson Lakes,SA,Retail,2025-12-18,True
+C2073,Aisha Harris,Burnside,SA,Retail,2025-12-20,False
+C2074,Ruby Singh,Prospect,SA,Retail,2025-12-21,False
+C2075,Ella Harris,Prospect,SA,Retail,2025-12-21,False
+C2076,Matilda Chen,Semaphore,SA,Retail,2025-12-21,True
+C2077,Sam Thompson,Newtown,NSW,Retail,2025-12-23,True
+C2078,Ivy Martin,Port Adelaide,SA,Retail,2025-12-23,False
+C2079,Matilda Scott,Stirling,SA,Retail,2025-12-23,False
+C2080,Ruby Kaur,Prospect,SA,Retail,2025-12-24,False
+C2081,Olivia Nguyen,Mawson Lakes,SA,Retail,2025-12-24,True
+C2082,James Lee,Fremantle,WA,Retail,2025-12-26,True
+C2083,Lily Kaur,Burnside,SA,Retail,2025-12-26,True
+C2084,Mei Kelly,Stirling,SA,Retail,2025-12-27,False
+C2085,Ethan Brown,New Farm,QLD,Retail,2025-12-28,False
+C2086,Ivy Harris,Kent Town,SA,Retail,2025-12-29,True
+C2087,Isla Anderson,Magill,SA,Retail,2025-12-29,False
+C2088,Hannah Hall,Newtown,NSW,Retail,2025-12-31,False
+C2089,Thomas Rossi,Semaphore,SA,Retail,2025-12-31,True
+C2090,Matilda White,Norwood,SA,Retail,2026-01-01,False
+C2091,Mia Brown,Kent Town,SA,Retail,2026-01-01,False
+C2092,Matilda King,Brighton,SA,Retail,2026-01-02,False
+C2093,Nina Murphy,Brighton,SA,Retail,2026-01-03,True
+C2094,Grace Martin,Prospect,SA,Retail,2026-01-03,True
+C2095,Aisha Patel,Geelong,VIC,Retail,2026-01-03,False
+C2096,Isla Kelly,Semaphore,SA,Retail,2026-01-04,False
+C2097,Hannah Smith,Burnside,SA,Retail,2026-01-06,False
+C2098,Lily Kelly,Norwood,SA,Retail,2026-01-06,False
+C2099,Noah Ryan,Fremantle,WA,Retail,2026-01-06,True
+C2100,Henry Taylor,Burnside,SA,Retail,2026-01-07,False
+C2101,Ben Scott,Glenelg,SA,Retail,2026-01-09,False
+C2102,Oliver Ryan,Brighton,SA,Retail,2026-01-10,False
+C2103,Ivy Davies,Port Adelaide,SA,Retail,2026-01-12,False
+C2104,Nina Thompson,Glenelg,SA,Retail,2026-01-13,True
+C2105,Nina Brown,Norwood,SA,Retail,2026-01-13,False
+C2106,Thomas Brown,Norwood,SA,Retail,2026-01-13,False
+C2107,Lucas King,Prospect,SA,Retail,2026-01-14,False
+C2108,Zoe Kaur,Burnside,SA,Retail,2026-01-14,False
+C2109,Harrison Scott,Brunswick,VIC,Retail,2026-01-15,False
+C2110,Hannah Singh,Prospect,SA,Retail,2026-01-15,False
+C2111,Hannah Taylor,Brighton,SA,Retail,2026-01-16,False
+C2112,Lily Smith,Magill,SA,Retail,2026-01-16,False
+C2113,Olivia King,Unley,SA,Retail,2026-01-17,True
+C2114,Matilda White,Brunswick,VIC,Retail,2026-01-18,False
+C2115,Lucas Young,Brunswick,VIC,Retail,2026-01-19,False
+C2116,Noah Davies,Geelong,VIC,Retail,2026-01-20,True
+C2117,Noah Murphy,Mawson Lakes,SA,Retail,2026-01-20,False
+C2118,Oliver Allen,Kent Town,SA,Retail,2026-01-21,True
+C2119,Isla Anderson,Magill,SA,Retail,2026-01-22,False
+C2120,Zoe White,Brighton,SA,Retail,2026-01-22,False
+C2121,Harrison Thompson,Norwood,SA,Retail,2026-01-23,True
+C2122,Chloe Rossi,Semaphore,SA,Retail,2026-01-24,True
+C2123,Thomas Allen,Kent Town,SA,Retail,2026-01-25,False
+C2124,Tom Singh,Mawson Lakes,SA,Retail,2026-01-25,False
+C2125,Aisha Chen,Semaphore,SA,Retail,2026-01-25,False
+C2126,Thomas Taylor,Darwin,NT,Retail,2026-01-26,True
+C2127,Leo Lee,Hobart,TAS,Retail,2026-01-26,False
+C2128,Archie Taylor,Norwood,SA,Retail,2026-01-26,True
+C2129,Lucas Thompson,Parramatta,NSW,Retail,2026-01-28,False
+C2130,Olivia Harris,Port Adelaide,SA,Retail,2026-01-28,False
+C2131,Charlotte Hall,Brighton,SA,Retail,2026-01-29,False
+C2132,Sam Taylor,Mawson Lakes,SA,Retail,2026-02-01,False
+C2133,Ben Young,Glenelg,SA,Retail,2026-02-03,False
+C2134,Lily Papadopoulos,Unley,SA,Retail,2026-02-03,False
+C2135,Thomas Papadopoulos,Magill,SA,Retail,2026-02-03,False
+C2136,Grace Murphy,Glenelg,SA,Retail,2026-02-03,False
+C2137,Aisha Nguyen,Brunswick,VIC,Retail,2026-02-04,False
+C2138,Raj Scott,Mawson Lakes,SA,Retail,2026-02-06,True
+C2139,Zoe Clarke,Subiaco,WA,Retail,2026-02-06,False
+C2140,Jack Wright,Mawson Lakes,SA,Retail,2026-02-08,False
+C2141,Wei Mitchell,Hobart,TAS,Retail,2026-02-10,False
+C2142,Leo Walker,Stirling,SA,Retail,2026-02-12,False
+C2143,Raj Patel,Norwood,SA,Retail,2026-02-12,True
+C2144,James Smith,Glenelg,SA,Retail,2026-02-13,True
+C2145,Harrison Davies,Unley,SA,Retail,2026-02-15,False
+C2146,Ivy Allen,Glenelg,SA,Retail,2026-02-15,False
+C2147,Oliver Hall,Brighton,SA,Retail,2026-02-16,False
+C2148,Ivy Kelly,Kent Town,SA,Retail,2026-02-17,True
+C2149,Jack Chen,Hobart,TAS,Retail,2026-02-17,False
+C2150,Tom Clarke,Mawson Lakes,SA,Retail,2026-02-17,True
+C2151,Priya Brown,Port Adelaide,SA,Retail,2026-02-18,False
+C2152,Liam Harris,Glenelg,SA,Retail,2026-02-18,False
+C2153,Lucas Lee,Burnside,SA,Retail,2026-02-19,False
+C2154,Aisha Brown,Geelong,VIC,Retail,2026-02-20,False
+C2155,Archie Davies,Hobart,TAS,Retail,2026-02-20,True
+C2156,Ava Brown,Norwood,SA,Retail,2026-02-21,False
+C2157,Sophie Brown,Burnside,SA,Retail,2026-02-21,True
+C2158,Lucas Wright,Norwood,SA,Retail,2026-02-22,False
+C2159,Oliver Young,Glenelg,SA,Retail,2026-02-22,False
+C2160,William Brown,Prospect,SA,Retail,2026-02-22,True
+C2161,Sophie Smith,Unley,SA,Retail,2026-02-22,False
+C2162,Ruby Martin,Magill,SA,Retail,2026-02-23,True
+C2163,Zoe Scott,Prospect,SA,Retail,2026-02-23,True
+C2164,Zoe Thompson,Braddon,ACT,Retail,2026-02-23,False
+C2165,Aisha Anderson,Fitzroy,VIC,Retail,2026-02-23,False
+C2166,Lucas Scott,Mawson Lakes,SA,Retail,2026-02-24,False
+C2167,Ava Papadopoulos,Mawson Lakes,SA,Retail,2026-02-25,False
+C2168,Ethan Ryan,Magill,SA,Retail,2026-02-25,True
+C2169,Daniel Walker,Geelong,VIC,Retail,2026-02-26,True
+C2170,Hannah Patel,Geelong,VIC,Retail,2026-02-27,False
+C2171,Leo Mitchell,Braddon,ACT,Retail,2026-02-27,False
+C2172,Raj Allen,Semaphore,SA,Retail,2026-02-27,False
+C2173,Raj Nguyen,Fremantle,WA,Retail,2026-02-28,False
+C2174,Liam Young,Prospect,SA,Retail,2026-03-01,False
+C2175,Tom Walker,Port Adelaide,SA,Retail,2026-03-02,False
+C2176,Aisha Martin,Geelong,VIC,Retail,2026-03-02,False
+C2177,Zoe Smith,Brighton,SA,Retail,2026-03-02,False
+C2178,Mei Anderson,Semaphore,SA,Retail,2026-03-03,False
+C2179,Mei White,Port Adelaide,SA,Retail,2026-03-03,False
+C2180,Ben Chen,Hobart,TAS,Retail,2026-03-03,False
+C2181,Ruby Brown,Newtown,NSW,Retail,2026-03-04,False
+C2182,Aisha Scott,Burnside,SA,Retail,2026-03-05,False
+C2183,Matilda Nguyen,Unley,SA,Retail,2026-03-05,True
+C2184,William Chen,Burnside,SA,Retail,2026-03-05,True
+C2185,William Taylor,Semaphore,SA,Retail,2026-03-05,False
+C2186,Wei White,Brighton,SA,Retail,2026-03-06,False
+C2187,Charlotte Martin,Prospect,SA,Retail,2026-03-07,False
+C2188,Ivy Brown,Prospect,SA,Retail,2026-03-07,False
+C2189,Matilda Ryan,Mawson Lakes,SA,Retail,2026-03-07,False
+C2190,Lily Singh,Parramatta,NSW,Retail,2026-03-08,True
+C2191,Thomas Anderson,Norwood,SA,Retail,2026-03-08,False
+C2192,Raj Mitchell,Unley,SA,Retail,2026-03-09,True
+C2193,Tom Brown,Port Adelaide,SA,Retail,2026-03-10,False
+C2194,Zoe Martin,Norwood,SA,Retail,2026-03-10,True
+C2195,Jack Wright,Fremantle,WA,Retail,2026-03-11,False
+C2196,Priya Allen,Stirling,SA,Retail,2026-03-12,False
+C2197,Raj Anderson,Port Adelaide,SA,Retail,2026-03-12,False
+C2198,Jack Young,Burnside,SA,Retail,2026-03-12,False
+C2199,Noah Nguyen,Magill,SA,Retail,2026-03-13,True
+C2200,Jack Thompson,Unley,SA,Retail,2026-03-14,False
+C2201,Ruby Brown,Semaphore,SA,Retail,2026-03-14,False
+C2202,Grace Martin,Magill,SA,Retail,2026-03-14,True
+C2203,Thomas Nguyen,Stirling,SA,Retail,2026-03-17,False
+C2204,Ethan Martin,Unley,SA,Retail,2026-03-17,False
+C2205,Lucas Harris,Geelong,VIC,Retail,2026-03-18,False
+C2206,Lucas Davies,Unley,SA,Retail,2026-03-18,False
+C2207,Priya Young,Glenelg,SA,Retail,2026-03-19,False
+C2208,Ben Papadopoulos,Norwood,SA,Retail,2026-03-20,False
+C2209,Priya King,Norwood,SA,Retail,2026-03-21,False
+C2210,Daniel Brown,Brunswick,VIC,Retail,2026-03-23,True
+C2211,Sophie White,Kent Town,SA,Retail,2026-03-27,False
+C2212,Sam Walker,Prospect,SA,Retail,2026-03-27,False
+C2213,Zoe White,Prospect,SA,Retail,2026-03-30,False
+C2214,Ruby Patel,Unley,SA,Retail,2026-03-31,False
+C2215,Matilda Allen,Unley,SA,Retail,2026-04-01,True
+C2216,Oliver Brown,Fremantle,WA,Retail,2026-04-02,False
+C2217,Grace King,Newtown,NSW,Retail,2026-04-02,False
+C2218,Liam Rossi,Port Adelaide,SA,Retail,2026-04-02,False
+C2219,Matilda Hall,Brighton,SA,Retail,2026-04-03,False
+C2220,Ben Allen,Unley,SA,Retail,2026-04-04,False
+C2221,Ethan Mitchell,Fitzroy,VIC,Retail,2026-04-05,False
+C2222,Ava Allen,Norwood,SA,Retail,2026-04-05,False
+C2223,Wei Kaur,Magill,SA,Retail,2026-04-05,False
+C2224,Jack Patel,Prospect,SA,Retail,2026-04-06,False
+C2225,Sam Davies,Stirling,SA,Retail,2026-04-06,True
+C2226,Wei Kaur,Brunswick,VIC,Retail,2026-04-08,False
+C2227,Hannah Brown,Burnside,SA,Retail,2026-04-09,False
+C2228,Isla Papadopoulos,Fitzroy,VIC,Retail,2026-04-09,False
+C2229,Thomas Chen,Kent Town,SA,Retail,2026-04-10,True
+C2230,James Davies,Stirling,SA,Retail,2026-04-13,True
+C2231,Raj Nguyen,Magill,SA,Retail,2026-04-14,True
+C2232,William Nguyen,Burnside,SA,Retail,2026-04-14,False
+C2233,Ava Allen,Stirling,SA,Retail,2026-04-15,False
+C2234,James Thompson,Newtown,NSW,Retail,2026-04-16,True
+C2235,William Chen,Norwood,SA,Retail,2026-04-16,False
+C2236,Matilda Brown,Fremantle,WA,Retail,2026-04-17,False
+C2237,Zoe Young,Port Adelaide,SA,Retail,2026-04-18,False
+C2238,Liam Walker,Fremantle,WA,Retail,2026-04-18,False
+C2239,Liam Anderson,Braddon,ACT,Retail,2026-04-18,True
+C2240,Mia Thompson,Unley,SA,Retail,2026-04-21,False
+C2241,Chloe Davies,Port Adelaide,SA,Retail,2026-04-22,False
+C2242,Isla Lee,Hobart,TAS,Retail,2026-04-23,False
+C2243,Harrison Murphy,Mawson Lakes,SA,Retail,2026-04-23,False
+C2244,Charlotte Rossi,Hobart,TAS,Retail,2026-04-25,False
+C2245,Mei Patel,Fitzroy,VIC,Retail,2026-04-26,True
+C2246,Lucas Singh,Burnside,SA,Retail,2026-04-30,False
+C2247,Sophie Mitchell,Norwood,SA,Retail,2026-04-30,False
+C2248,Priya Chen,Unley,SA,Retail,2026-04-30,False
+C2249,Wei Thompson,Port Adelaide,SA,Retail,2026-05-01,False
+C2250,Max Young,Prospect,SA,Retail,2026-05-01,False
+C2251,Mia Ryan,Stirling,SA,Retail,2026-05-02,True
+C2252,Sophie Mitchell,Burnside,SA,Retail,2026-05-02,False
+C2253,William Nguyen,Brighton,SA,Retail,2026-05-03,False
+C2254,Ivy Ryan,Burnside,SA,Retail,2026-05-03,False
+C2255,Harrison White,Fremantle,WA,Retail,2026-05-03,False
+C2256,Nina Young,Semaphore,SA,Retail,2026-05-04,True
+C2257,Leo Papadopoulos,Subiaco,WA,Retail,2026-05-05,False
+C2258,Amelia Clarke,Mawson Lakes,SA,Retail,2026-05-05,False
+C2259,Ella Lee,Mawson Lakes,SA,Retail,2026-05-05,False
+C2260,Lily Harris,Unley,SA,Retail,2026-05-06,False
+C2261,Nina Martin,Kent Town,SA,Retail,2026-05-07,True
+C2262,Charlotte Anderson,Brighton,SA,Retail,2026-05-07,False
+C2263,Noah Patel,Glenelg,SA,Retail,2026-05-08,True
+C2264,Aisha Patel,Semaphore,SA,Retail,2026-05-10,False
+C2265,Thomas Clarke,Magill,SA,Retail,2026-05-10,False
+C2266,Liam Scott,New Farm,QLD,Retail,2026-05-11,True
+C2267,Aisha Scott,Norwood,SA,Retail,2026-05-11,False
+C2268,Amelia Walker,Norwood,SA,Retail,2026-05-12,False
+C2269,Jack Allen,Norwood,SA,Retail,2026-05-12,False
+C2270,Archie Davies,Stirling,SA,Retail,2026-05-12,False
+C2271,Ivy Kaur,Hobart,TAS,Retail,2026-05-13,False
+C2272,Max Patel,Burnside,SA,Retail,2026-05-13,False
+C2273,Lucas Ryan,Fitzroy,VIC,Retail,2026-05-13,False
+C2274,Aisha Patel,Geelong,VIC,Retail,2026-05-18,False
+C2275,Nina Walker,Newtown,NSW,Retail,2026-05-19,False
+C2276,Tom Smith,Unley,SA,Retail,2026-05-19,False
+C2277,Tom Scott,Semaphore,SA,Retail,2026-05-19,True
+C2278,Jack Anderson,Prospect,SA,Retail,2026-05-20,False
+C2279,Aisha Hall,Port Adelaide,SA,Retail,2026-05-21,True
+C2280,Zoe Wright,Mawson Lakes,SA,Retail,2026-05-22,True
+C2281,Henry White,Kent Town,SA,Retail,2026-05-23,False
+C2282,Ben King,Kent Town,SA,Retail,2026-05-24,False
+C2283,James Chen,Newtown,NSW,Retail,2026-05-25,False
+C2284,Jack King,Mawson Lakes,SA,Retail,2026-05-26,False
+C2285,Henry Thompson,Burnside,SA,Retail,2026-05-26,False
+C2286,Sam Wright,Mawson Lakes,SA,Retail,2026-05-27,False
+C2287,Thomas Nguyen,Semaphore,SA,Retail,2026-05-27,False
+C2288,Mia Hall,Fitzroy,VIC,Retail,2026-05-28,True
+C2289,Max Chen,Norwood,SA,Retail,2026-05-28,False
+C2290,Lily Wright,Mawson Lakes,SA,Retail,2026-06-01,True
+C2291,Liam Davies,New Farm,QLD,Retail,2026-06-01,False
+C2292,Hannah Papadopoulos,Braddon,ACT,Retail,2026-06-01,False
+C2293,Mei Davies,Brighton,SA,Retail,2026-06-02,True
+C2294,Liam Thompson,Semaphore,SA,Retail,2026-06-03,True
+C2295,Daniel Scott,Norwood,SA,Retail,2026-06-05,False
+C2296,Aisha Wilson,Port Adelaide,SA,Retail,2026-06-06,True
+C2297,Ava Mitchell,Unley,SA,Retail,2026-06-06,False
+C2298,Raj Martin,Glenelg,SA,Retail,2026-06-07,False
+C2299,Ava Lee,Prospect,SA,Retail,2026-06-08,False
+C2300,Mia Patel,Semaphore,SA,Retail,2026-06-09,False
